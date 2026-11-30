@@ -1,13 +1,13 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v30_2026-11-30.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v31_2026-11-30.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-11-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v30_2026-11-30.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-11-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v31_2026-11-30.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **30.11.2026 12:11**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-11-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v30_2026-11-30.docx`
-- Párrafos: 561
+- Última modificación del `.docx`: **30.11.2026 15:34**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-11-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v31_2026-11-30.docx`
+- Párrafos: 563
 - Resaltados: {'magenta': 306, 'yellow': 151, 'cyan': 31, 'green': 37}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 138
 - Comentarios pendientes en el documento: 0
@@ -517,12 +517,13 @@ Anexo N.° 2. Matriz de Valoración de Riesgos de SBIA
 Anexo N.° 3. Contenido mínimo de la Evaluación de Impacto de Riesgo Alto (EIRA)
 Anexo N.° 4. Lista de verificación de producción
 Anexo N.° 1: Ficha de Definición de Caso de Uso
-Esta ficha recopila la información para comprender la necesidad o el caso de uso, identificar la alternativa tecnológica más adecuada, sea una automatización o una solución de IA, y evaluar sus aspectos de seguridad, datos y riesgo. El propietario del caso de uso la elabora con la información técnica de la INSI y responde por su contenido. Consigna por remisión lo que ya consta en otro instrumento.
+Esta ficha recopila la información para comprender la necesidad o el caso de uso, identificar la alternativa tecnológica más adecuada, sea una automatización o una solución de IA, y evaluar sus aspectos de seguridad, datos y riesgo. El propietario del caso de uso la elabora con la información técnica de la INSI, la incorpora a la documentación de su iniciativa (numeral 6.15.1) y responde por su contenido. Consigna por remisión lo que ya consta en otro instrumento.
 Sección 1. Identificación
 
 | Denominación del caso de uso |  |
 | Unidad de organización solicitante |  |
 | Unidad responsable de la operación y del monitoreo |  |
+| Instrumento de gestión por el que llega la iniciativa | ☐ Demanda informática  ☐ Proyecto informático  ☐ Programa o proyecto institucional  ☐ Proyecto de inversión  ☐ Otro: |
 | Fecha |  |
 
 Sección 2. Necesidad y pertinencia de la automatización o de la solución de IA
@@ -563,6 +564,7 @@ Sección 4. Datos
 | ☐ Datos personales (nombres, DNI, domicilio, correo, teléfono) ☐ Datos sensibles (ingresos de personas naturales, origen racial o étnico, opiniones o convicciones políticas, religiosas o filosóficas, afiliación sindical, salud o vida sexual) ☐ Datos biométricos (huella, rostro, voz) ☐ Información sujeta a reserva tributaria (artículo 85 del TUO del Código Tributario) ☐ Información obtenida para la gestión del riesgo aduanero (artículo 163 de la Ley General de Aduanas) | ☐ Información clasificada como confidencial o restringida ☐ Información sobre personas tomada de internet, redes sociales, cámaras o registros de ubicación ☐ Código fuente de sistemas de la SUNAT ☐ Documentos o publicaciones de terceros protegidos por derechos de autor ☐ Ninguno de los anteriores |
 | ¿Qué norma o función permite a su unidad usar esta información para este fin? ¿Hay restricciones para usarla o compartirla? Si no lo sabe, indíquelo. |  |
 | ¿Qué normas regulan la ejecución del proceso? |  |
+| ¿La solución requiere interpretar normas tributarias o aduaneras? | ☐ Sí  ☐ No  ☐ No sé |
 | ¿La información suele estar completa, actualizada y correcta? | ☐ Sí  ☐ Con problemas ocasionales  ☐ Con problemas frecuentes Describa los problemas: |
 | ¿Se guardan registros de casos ya atendidos, con su resultado? Indique desde qué año, cuántos casos (aprox.) y en qué sistema o archivo. | ☐ Sí  ☐ En parte  ☐ No |
 
@@ -610,7 +612,7 @@ Explicación a la persona afectada: criterios y factores clave que la SUNAT info
 Cumplimiento normativo: Ley N.° 31814, RLIA, protección de datos personales e información reservada.
 Indicadores de impacto que el plan de monitoreo incorpora (numeral 6.11.3).
 Versión de la EIRA y fecha de su elaboración o actualización.
-Revisiones y aprobación: firmas del propietario del caso de uso y de la INSI, constancia de las opiniones y acuerdo de aprobación.
+Revisiones y aprobación: firmas del propietario del caso de uso y de la INSI, evaluación de la Comisión, constancia de las opiniones de la OII y, si corresponde, de la INJT o de la INJA, y acuerdo de aprobación del CGTD.
 Anexo N.° 4: Lista de verificación de producción
 Cada fila es un requisito; la marca indica antes de qué momento debe estar cumplido. Sirve al propietario del caso de uso y a quien aprueba cada hito.
 
@@ -627,7 +629,7 @@ Cada fila es un requisito; la marca indica antes de qué momento debe estar cump
 | 10. Requisitos, controles y supervisión humana ajustados, si la clasificación aprobada difiere de la propuesta (numeral 6.4.1) |  |  | ✓ |  |
 | 11. Verificación de los controles según el numeral 6.4.4; en riesgo alto, incluidas las medidas de mitigación de la EIRA |  |  | ✓ |  |
 | 12. Requisitos del personal de supervisión verificados (numeral 6.7.2) |  |  | ✓ |  |
-| 13. Certificación y validación aprobada (etapa 5) |  |  | ✓ | ✓ |
+| 13. Certificación y validación aprobada o, si la Comisión no verifica, conformidades de la INSI y del propietario del caso de uso (etapa 5 y numeral 6.4.4) |  |  | ✓ | ✓ |
 | 14. Plan de monitoreo aprobado (numeral 6.11.3) |  |  | ✓ |  |
 | 15. Puesta en producción aprobada por la INSI; no aplica al servicio de un tercero (etapa 6) |  |  | ✓ |  |
 | 16. Revisión de la clasificación y EIRA actualizada, aprobadas en un solo acto (numerales 6.2.1 y 6.4.8) |  |  |  | ✓ |
