@@ -1,15 +1,15 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v31_2026-11-30.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v34_2026-12-02.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-11-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v31_2026-11-30.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-02/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v34_2026-12-02.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **30.11.2026 15:34**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-11-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v31_2026-11-30.docx`
+- Última modificación del `.docx`: **02.12.2026 16:05**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-02/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v34_2026-12-02.docx`
 - Párrafos: 563
 - Resaltados: {'magenta': 306, 'yellow': 151, 'cyan': 31, 'green': 37}  ·  amarillo = 1.ª iteración, cian = 2.ª
-- Notas al pie: 138
+- Notas al pie: 136
 - Comentarios pendientes en el documento: 0
 
 ## Carátula — contenido de los cuadros de texto
@@ -250,7 +250,7 @@ Las responsabilidades que la presente directiva asigna a una unidad de organizac
 5.5.6	Da soporte a los cuatro niveles el rol siguiente:
 
 | Rol | Responsabilidades |
-| Recursos Humanos y desarrollo de capacidades: INRH | a. Formula y gestiona las estrategias de recursos humanos relacionadas con la adopción y el uso de los SBIA, y las propone, con el apoyo técnico de la Comisión[^40]. b. Consolida y evalúa la incorporación de los requerimientos en los documentos de gestión, a fin de conducir las acciones de sensibilización, capacitación y gestión del cambio en IA (numeral 6.14.1)[^41]. |
+| Recursos Humanos y desarrollo de capacidades: INRH | a. Formula y gestiona las estrategias de recursos humanos relacionadas con la adopción y el uso de los SBIA, y las propone, con el apoyo técnico del OIA[^40]. b. Consolida y evalúa la incorporación de los requerimientos en los documentos de gestión, a fin de conducir las acciones de sensibilización, capacitación y gestión del cambio en IA (numeral 6.14.1)[^41]. |
 
 DISPOSICIONES ESPECÍFICAS
 6.1	Del ciclo de vida de los SBIA
@@ -450,8 +450,8 @@ La opinión del ODP, si el proveedor tratará los datos personales fuera del ter
 En el servicio de un tercero, la opinión de la INALI sobre la compatibilidad de los términos de uso o del convenio con las obligaciones de la SUNAT en materia de datos.
 Si una opinión advierte un incumplimiento o una incompatibilidad, la unidad no contrata mientras subsista.
 6.14	De la capacitación, la ética y la integridad
-6.14.1	La INRH solicita las necesidades de formación y sensibilización vinculadas a IA a los órganos competentes y con el apoyo técnico del OIA, las consolida y evalúa su incorporación en el Plan de Desarrollo de las Personas y en el Plan de Comunicación Interna, según corresponda, para su posterior ejecución[^112]. Todo el personal vinculado al diseño, el desarrollo, la implementación, la evaluación o el uso de SBIA recibe sensibilización[^113].
-El Plan de Desarrollo de las Personas determina las necesidades de capacitación, los contenidos, las modalidades y la evaluación de resultados. Mientras el Plan no lo determine, las acciones abordan, como mínimo, el ciclo de vida y los riesgos de los SBIA, el uso seguro de los SBIA de apoyo, la Política institucional de IA, la ética y la prevención de sesgos, la protección de datos personales y la reserva tributaria y la información obtenida para la gestión del riesgo aduanero[^114]. La INRH participa en las acciones de gestión del cambio necesarias para adoptar el SGIA, en el ámbito de sus competencias y sobre la base de los lineamientos y requerimientos definidos por la Comisión[^115].
+6.14.1	La INRH solicita las necesidades de formación y sensibilización vinculadas a IA a los órganos competentes y con el apoyo técnico del OIA, las consolida y evalúa su incorporación en el Plan de Desarrollo de Personas y en el Plan de Comunicación Interna, según corresponda, para su posterior ejecución[^112].
+La INRH participa en las acciones de gestión del cambio necesarias para adoptar el SGIA, en el ámbito de sus competencias y sobre la base de los lineamientos y requerimientos definidos por el OIA[^115].
 6.14.2	Las acciones de comportamiento probo y ético del numeral 27.1 del artículo 27 del RLIA[^116] toman forma en el equipo técnico multidisciplinario, la evaluación del caso de uso, la EIRA y las medidas frente al sesgo.
 La OII promueve que el personal cumpla el Código de Ética de la Función Pública, su Reglamento y las normas de integridad al desarrollar, implementar y usar SBIA, así como los principios éticos de la OCDE en materia de IA[^117] y los Principios Rectores del Proceso de Hiroshima del G7, en lo aplicable[^118]. La OII administra el canal de consultas éticas del personal en materia de IA.
 6.15	De la articulación con los instrumentos de gestión
@@ -679,7 +679,7 @@ Cada llamada `[^n]` del texto remite a la nota `[^n]` de esta lista. Las citas n
 [^37]: Literales c) y d) del artículo 63 de la Sección Primera del ROF.
 [^38]: Artículo 62 de la Sección Primera del ROF.
 [^39]: Literal c) del artículo 63 de la Sección Primera del ROF.
-[^40]: Literal a) del artículo 42 de la Sección Primera del ROF.
+[^40]: Literal a) del artículo 42 de la Sección Primera del ROF, y numeral 10.1 del artículo 10 de la Directiva N.° 002-2026-PCM/SGTD.
 [^41]: Literal f) del artículo 42 de la Sección Primera del ROF.
 [^42]: Literal e) del artículo 289 de la Sección Segunda del ROF.
 [^43]: Literal c) del artículo 303 de la Sección Segunda del ROF.
@@ -751,9 +751,7 @@ Cada llamada `[^n]` del texto remite a la nota `[^n]` de esta lista. Las citas n
 [^109]: El numeral 25.1 del artículo 25 del RLIA reconoce el respeto del secreto industrial y comercial al regular la transparencia algorítmica hacia el usuario. Se toma como referencia.
 [^110]: Literal k) del artículo 126 de la Sección Segunda y literal j) del artículo 36 de la Sección Primera del ROF.
 [^111]: Artículo 15 de la Ley N.° 29733.
-[^112]: Literales a) y f) del artículo 42 de la Sección Primera del ROF.
-[^113]: Literal f) del artículo 7 del RLIA; cláusula 7.3 de la NTP-ISO/IEC 42001:2025.
-[^114]: Numeral 28.5 del artículo 28 del RLIA; cláusula 7.2 y control A.4.6 del Anexo A de la NTP-ISO/IEC 42001:2025.
+[^112]: Literales a) y f) del artículo 42 de la Sección Primera del ROF, y literal c) del numeral 10.2 del artículo 10 de la Directiva N.° 002-2026-PCM/SGTD.
 [^115]: Numerales 28.1 y 28.2 del artículo 28 del RLIA.
 [^116]: Numeral 27.1 del artículo 27 del RLIA.
 [^117]: Desarrolla el numeral 28.9 del artículo 28 del RLIA. La promoción corresponde a la OII según el literal b) del artículo 32 de la Sección Primera del ROF.
