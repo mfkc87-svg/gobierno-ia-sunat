@@ -1,12 +1,12 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v42_2026-12-04.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v43_2026-12-04.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v42_2026-12-04.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v43_2026-12-04.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **04.12.2026 09:39**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v42_2026-12-04.docx`
+- Última modificación del `.docx`: **04.12.2026 09:46**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v43_2026-12-04.docx`
 - Párrafos: 580
 - Resaltados: {'lightGray': 409, 'magenta': 409, 'yellow': 153, 'cyan': 28, 'green': 35}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
@@ -353,7 +353,7 @@ En los SBIA que el propietario del caso de uso construye en una plataforma aprob
 6.6.9	Al aprobar el Diseño de Solución Informática (numeral 6.6.3), la INSI determina, con el OGD, dónde y bajo qué jurisdicción se procesan y almacenan los datos y los modelos del SBIA en cada fase, como el entrenamiento, la inferencia, la telemetría y los respaldos, según la sensibilidad de la información. En el servicio de un tercero, la INSI lo verifica antes de contratar, en su opinión técnica (numeral 6.13.5). Además, rigen las reglas siguientes:
 La información reservada se procesa solo en infraestructura bajo control de la SUNAT (numerales 4.15 y 6.8.3).
 El contrato del servicio de un tercero identifica a los subencargados, la ubicación del tratamiento y la jurisdicción aplicable (numeral 6.13.2).
-Si el servicio de un tercero trata datos personales fuera del territorio nacional, la INSI solicita la opinión del ODP (numeral 6.13.5).
+Si el servicio de un tercero procesa datos personales fuera del territorio nacional, la INSI solicita la opinión del ODP (numeral 6.13.5).
 El documento de arquitectura de los SBIA desarrolla los criterios de ubicación y jurisdicción (numeral 7.6).
 6.7	De la supervisión humana
 6.7.1	Todo SBIA cuenta con supervisión humana proporcional a su nivel de riesgo[^65]. Es efectiva cuando quien la ejerce recibe información y tiempo suficientes para revisar el resultado e intervenir. Aceptar el resultado sin revisarlo no es supervisión. Las modalidades se suman según el SBIA:
@@ -462,7 +462,7 @@ En riesgo aceptable, la unidad incorpora las cláusulas de transparencia del mod
 6.13.3	Los TDR o las EETT incluyen una cláusula que prohíbe al proveedor, a su personal y a sus subencargados usar la información institucional, las instrucciones que la SUNAT les remita y los resultados y registros de interacción para entrenar, ajustar o mejorar sus modelos o para fines ajenos al contrato[^111]. La prohibición no alcanza al ajuste de un modelo objeto del contrato para uso exclusivo de la SUNAT.
 6.13.4	Si el SBIA es de riesgo alto, los TDR o las EETT obligan al proveedor a entregar, antes de la etapa 5 y con cada cambio de versión, la finalidad, las capacidades y las limitaciones del modelo, una descripción general de sus datos de entrenamiento y sus evaluaciones de desempeño y de sesgo[^112]. La obligación no comprende su secreto industrial o comercial[^113]. Si no alcanza para documentar el modelo, la INSI propone un control compensatorio con pruebas propias.
 6.13.5	Antes de contratar un SBIA o de suscribirse a él, la unidad que lo gestiona pide, según corresponda:
-La opinión técnica de la INSI, que verifica que los TDR o las EETT incorporan los requisitos y las cláusulas de los numerales anteriores[^114], y la ubicación y la jurisdicción determinadas con el OGD (numeral 6.6.9). Si el servicio de un tercero trata datos personales fuera del territorio nacional, la INSI solicita además la opinión del ODP[^115].
+La opinión técnica de la INSI, que verifica que los TDR o las EETT incorporan los requisitos y las cláusulas de los numerales anteriores[^114], y la ubicación y la jurisdicción determinadas con el OGD (numeral 6.6.9). Si el servicio de un tercero procesa datos personales fuera del territorio nacional, la INSI solicita además la opinión del ODP[^115].
 En el servicio de un tercero, la opinión de la INALI sobre la compatibilidad de los términos de uso o del convenio con las obligaciones de la SUNAT en materia de datos.
 Si una opinión advierte un incumplimiento o una incompatibilidad, la unidad no contrata mientras subsista.
 6.14	De la capacitación, la ética y la integridad
