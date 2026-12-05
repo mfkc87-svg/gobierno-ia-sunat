@@ -1,14 +1,14 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v44_2026-12-04.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v45_2026-12-04.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v44_2026-12-04.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v45_2026-12-04.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **04.12.2026 10:17**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v44_2026-12-04.docx`
+- Última modificación del `.docx`: **04.12.2026 16:34**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-04/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v45_2026-12-04.docx`
 - Párrafos: 580
-- Resaltados: {'lightGray': 377, 'magenta': 390, 'yellow': 154, 'cyan': 28, 'green': 35}  ·  amarillo = 1.ª iteración, cian = 2.ª
+- Resaltados: ninguno
 - Notas al pie: 135
 - Comentarios pendientes en el documento: 0
 
