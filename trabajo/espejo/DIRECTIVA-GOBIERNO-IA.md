@@ -1,12 +1,12 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v48_2026-12-18.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v49_2026-12-24.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-18/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v48_2026-12-18.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-24/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v49_2026-12-24.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **18.12.2026 15:50**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-18/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v48_2026-12-18.docx`
+- Última modificación del `.docx`: **24.12.2026 11:09**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-24/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v49_2026-12-24.docx`
 - Párrafos: 580
 - Resaltados: ninguno
 - Notas al pie: 137
@@ -192,7 +192,7 @@ Todo SBIA cumple siempre lo que exigen las leyes y sus reglamentos, incluido el 
 | Calidad y fiabilidad | Los SBIA operan de forma segura, robusta y fiable durante todo su ciclo de vida, con datos adecuados y controles que reducen errores y riesgos. |
 | Respeto de la propiedad intelectual | La IA respeta los derechos de autor, los derechos conexos y las demás normas de propiedad intelectual. |
 | Sensibilización y desarrollo de capacidades | El personal recibe sensibilización y capacitación para usar la IA de forma segura, responsable y ética, y para comprender sus riesgos y oportunidades. |
-| Sostenibilidad | La SUNAT usa la IA considerando los impactos humanos, sociales, económicos, culturales y ambientales, con prácticas que reducen el consumo de energía y de recursos. |
+| Sostenibilidad | La SUNAT usa la IA considerando los impactos humanos, sociales, económicos, culturales y ambientales, con prácticas que reducen el consumo de energía y de recursos. Prevé, desde el diseño, que cada SBIA pueda seguir operando en el tiempo, con el personal, el soporte y la capacidad de infraestructura que necesita. |
 
 5.4	De la conducción del Gobierno de IA
 5.4.1	El CGTD conduce el Gobierno de IA en la SUNAT[^4] y ejerce las responsabilidades que le asigna la presente directiva, al amparo de su norma de conformación[^5].
@@ -234,9 +234,9 @@ Las responsabilidades que la presente directiva asigna a una unidad de organizac
 5.5.3	En el nivel de negocio están los roles siguientes:
 
 | Rol | Responsabilidades |
-| Propietario del caso de uso | a. Responde por la finalidad, la necesidad, los beneficios, los resultados, los riesgos funcionales, la supervisión humana y el uso adecuado del SBIA (numeral 6.3.1). b. Formula la Ficha de Definición de Caso de Uso, la prioriza con su Superintendencia Nacional Adjunta y la incorpora al instrumento de gestión (numerales 6.1.1 y 6.15). c. Elabora la EIRA con la INSI y responde por su integridad funcional (numeral 6.4.7). d. Define la supervisión humana, la hoja informativa, el etiquetado visible y el tratamiento de los datos personales (numerales 6.7, 6.8.4 y 6.10.1). e. Aplica y declara los controles que recaen sobre el proceso; aprueba el plan de monitoreo con la conformidad de la INSI, mide sus indicadores y reporta al OIA (numerales 6.4.4 y 6.11.3). f. Califica los cambios, trata los hallazgos funcionales y suspende el SBIA ante indicios de uso indebido (numerales 6.4.6, 6.11.4 y 6.11.5). g. Acredita la base legal del uso de información reservada y la autorización para usar contenidos protegidos por el derecho de autor (numerales 6.9.2 y 6.9.3). |
+| Propietario del caso de uso | a. Responde por la finalidad, la necesidad, los resultados, los riesgos funcionales, la supervisión humana y el uso adecuado del SBIA (numeral 6.3.1). b. Formula la Ficha de Definición de Caso de Uso, la prioriza con su Superintendencia Nacional Adjunta y la incorpora al instrumento de gestión (numerales 6.1.1 y 6.15). c. Elabora la EIRA con la INSI y responde por su integridad funcional (numeral 6.4.7). d. Define la supervisión humana, la hoja informativa, el etiquetado visible y el tratamiento de los datos personales (numerales 6.7, 6.8.4 y 6.10.1). e. Aplica y declara los controles que recaen sobre el proceso; aprueba el plan de monitoreo con la conformidad de la INSI, mide sus indicadores y reporta al OIA (numerales 6.4.4 y 6.11.3). f. Califica los cambios, trata los hallazgos funcionales y suspende el SBIA ante indicios de uso indebido (numerales 6.4.6, 6.11.4 y 6.11.5). g. Acredita la base legal del uso de información reservada y la autorización para usar contenidos protegidos por el derecho de autor (numerales 6.9.2 y 6.9.3). |
 | Visión de negocio y de gestión: un representante de cada Superintendencia Nacional Adjunta, designado por ella | a. Integra la Comisión y opina sobre los casos de uso de su ámbito: los procesos de su Superintendencia Nacional Adjunta y su impacto en los administrados o en el personal. No sustituye al propietario del caso de uso, a quien el Coordinador convoca cuando la Comisión evalúa su caso de uso. |
-| Integración de programas y proyectos institucionales: OIPPI | a. Promueve una visión integral, sistemática y coordinada, y la reutilización de las soluciones tecnológicas, en el caso de negocio de las iniciativas de SBIA[^12]. b. En los SBIA que forman parte de un programa o proyecto institucional, valida su plan de beneficios, monitorea el logro de sus objetivos y beneficios, y reporta su realización ante las instancias pertinentes. Remite al OIA, en el plazo que fija el CGTD, la información de esos SBIA para la relación de los proyectos de SBIA que este remite al CGTD[^13] y para su seguimiento en el Informe Trimestral de Gobierno de IA[^14]. |
+| Integración de programas y proyectos institucionales: OIPPI | a. Promueve una visión integral, sistemática y coordinada, y la reutilización de las soluciones tecnológicas, en el caso de negocio de las iniciativas de SBIA[^12]. b. En los SBIA que forman parte de un programa o proyecto institucional, participa en la evaluación del caso de uso en el ámbito de sus competencias (numeral 5.4.2) y cautela su articulación con el caso de negocio y con los mecanismos de gestión del MGPP. Remite al OIA, en el plazo que fija el CGTD, la información de esos SBIA para la relación de los proyectos de SBIA que este remite al CGTD[^13] y para su seguimiento en el Informe Trimestral de Gobierno de IA[^14]. |
 
 5.5.4	En el nivel tecnológico están los roles siguientes:
 
@@ -300,7 +300,7 @@ Incumplimiento de la Política institucional de IA o de la normativa aplicable a
 Una alternativa sin IA logra el resultado: la iniciativa sigue sin el componente de IA. Si el propietario del caso de uso discrepa, puede pedir al Coordinador que eleve el caso al CGTD, que decide.
 6.3	Del propietario, la unidad a cargo y el equipo de cada SBIA
 6.3.1	Todo SBIA cuenta con:
-Un propietario del caso de uso. Responde por la finalidad, la necesidad, los beneficios, los resultados, los riesgos funcionales, la supervisión humana y el uso adecuado del SBIA. Si el propietario del caso de uso no es la unidad dueña del proceso según el ROF y el SBIA modifica el proceso o sus criterios, canaliza el caso de uso a través de la unidad dueña del proceso. Esta da su conformidad y define cómo se modifica el proceso antes de que el propietario del caso de uso presente la Ficha (Anexo N.° 1). Ante la duda sobre si el SBIA modifica el proceso, el propietario del caso de uso obtiene esa conformidad.
+Un propietario del caso de uso. Responde por la finalidad, la necesidad, los resultados, los riesgos funcionales, la supervisión humana y el uso adecuado del SBIA. La gestión de los beneficios sigue el instrumento de gestión de la iniciativa (numeral 6.15). Si el propietario del caso de uso no es la unidad dueña del proceso según el ROF y el SBIA modifica el proceso o sus criterios, canaliza el caso de uso a través de la unidad dueña del proceso. Esta da su conformidad y define cómo se modifica el proceso antes de que el propietario del caso de uso presente la Ficha (Anexo N.° 1). Ante la duda sobre si el SBIA modifica el proceso, el propietario del caso de uso obtiene esa conformidad.
 Una unidad de la INSI a cargo en cada etapa, la competente según el ROF, que precisa la metodología del ciclo de vida (numeral 7.6). En los SBIA existentes, la INSI la identifica cuando el OIA los incorpora al Inventario (numeral 7.14).
 Un equipo técnico multidisciplinario, conformado según la necesidad y la complejidad de la materia o del problema público que atiende el SBIA, y proporcional al nivel de riesgo del SBIA[^48].
 6.3.2	El propietario del caso de uso y la INSI conforman el equipo antes de la etapa 4 o, si el SBIA requiere EIRA, al iniciar su elaboración en la etapa 3. La INSI incorpora a sus unidades que el SBIA requiere, y el propietario del caso de uso, a las demás unidades competentes en las materias del SBIA.
