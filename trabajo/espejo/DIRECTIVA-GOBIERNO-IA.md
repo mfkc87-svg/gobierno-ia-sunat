@@ -1,14 +1,14 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v56_2026-12-28.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v57_2026-12-28.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v56_2026-12-28.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v57_2026-12-28.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **28.12.2026 16:58**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v56_2026-12-28.docx`
+- Última modificación del `.docx`: **28.12.2026 17:07**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v57_2026-12-28.docx`
 - Párrafos: 594
-- Resaltados: {'yellow': 6, 'cyan': 21}  ·  amarillo = 1.ª iteración, cian = 2.ª
+- Resaltados: {'yellow': 6, 'cyan': 22}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
 - Comentarios pendientes en el documento: 0
 
@@ -486,11 +486,11 @@ Si el componente es un SBIA de apoyo, la INSI lo evalúa con la ficha de necesid
 6.15.5	En los SBIA que forman parte de un programa o proyecto institucional, el CGTD gobierna el componente de IA; en todo lo demás, la gestión del programa o proyecto se rige por el MGPP. El CGTD y la Comisión no evalúan la pertinencia, la prioridad, el alcance ni la continuidad del programa o proyecto, que corresponden a quienes lo aprueban según el MGPP.
 El propietario del caso de uso incorpora la Ficha a la documentación del programa o proyecto cuando identifica el componente de IA y puede definir su finalidad y su contexto de uso. En todo caso, lo hace antes de que la INSI apruebe el Diseño de Solución Informática.
 Si lo identifica en la formulación, la incorpora a la documentación de esa etapa. Si lo identifica en la planificación o la ejecución, la incorpora a la documentación de gestión vigente. Incorporarla no modifica por sí solo el caso de negocio, el plan de gestión ni los compromisos aprobados.
-La Comisión emite su opinión una vez, con el Diseño de Solución Informática en su versión final, y la actualiza solo si después aparece un componente de IA nuevo. Si la INSI advierte un componente no declarado, lo comunica al propietario del caso de uso y a la Comisión.
+La Comisión emite su opinión una vez, con el Diseño de Solución Informática en su versión final. La opinión se mantiene vigente mientras no cambien las condiciones que la sustentaron. Si aparece un componente de IA nuevo o cambia lo que señala el numeral 6.15.1, la Comisión evalúa solo lo nuevo o lo que cambió. Los cambios significativos siguen los numerales 6.11.5 y 6.11.6. Si la INSI advierte un componente no declarado, lo comunica al propietario del caso de uso y a la Comisión.
 El programa o proyecto vincula las aprobaciones, conformidades y constancias del numeral 6.1.1 con el entregable, componente, hito de control o actividad que corresponda. Si no hay un hito, incorpora la evidencia a su documentación antes de continuar. Este vínculo no modifica los hitos, las responsabilidades ni las aprobaciones del MGPP.
-Mientras el programa o proyecto esté en gestión, su documentación contiene la evidencia de cada etapa del SBIA:
+La documentación del programa o proyecto incorpora la evidencia de las etapas del SBIA que se desarrollan mientras está en gestión, según el hito de cada etapa en el numeral 6.1.1. Cuando concluye, la evidencia de la operación, los cambios y el retiro sigue lo que dispone la presente directiva, salvo que afecte compromisos pendientes del programa o proyecto. La evidencia de cada etapa es la siguiente:
 Ideación: la Ficha de Definición de Caso de Uso (Anexo N.° 1).
-Evaluación de viabilidad y clasificación de riesgo: la opinión de la Comisión y, en riesgo aceptable, el acuerdo del CGTD.
+Evaluación de viabilidad y clasificación de riesgo: la opinión de la Comisión y, en riesgo aceptable, la aprobación que corresponde según el numeral 6.2.1.
 Diseño: el Diseño de Solución Informática aprobado y, en riesgo alto, la EIRA y el acuerdo del CGTD.
 Desarrollo o adquisición: la conformidad de la INSI.
 Verificación y validación: los resultados de las pruebas, las conformidades de la INSI y del propietario del caso de uso, el plan de monitoreo aprobado y, en los casos del numeral 6.4.4, la constancia de la Comisión.
