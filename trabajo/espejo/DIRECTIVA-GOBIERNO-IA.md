@@ -1,12 +1,12 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v54_2026-12-28.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v55_2026-12-28.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v54_2026-12-28.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v55_2026-12-28.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **28.12.2026 15:19**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v54_2026-12-28.docx`
+- Última modificación del `.docx`: **28.12.2026 16:22**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v55_2026-12-28.docx`
 - Párrafos: 594
 - Resaltados: {'yellow': 6, 'cyan': 21}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
@@ -309,7 +309,7 @@ Un equipo técnico multidisciplinario, conformado según la necesidad y la compl
 6.4.1	La Comisión propone la clasificación de riesgo de cada SBIA en la etapa 2, según los criterios del numeral 5.2, con la opinión de la INALI sobre la aplicación de los artículos 22 a 24 del RLIA. La INALI opina con la evaluación técnica previa que la INSI incorpora por escrito al expediente del caso de uso en esa etapa. La Comisión indica también si el SBIA es estratégico. En los casos que le corresponden (numeral 6.2.1), el CGTD se pronuncia sobre cada SBIA por separado.
 Si la clasificación de riesgo aprobada difiere de la propuesta, el propietario del caso de uso y la INSI ajustan los requisitos, los controles y la supervisión humana antes del despliegue.
 6.4.2	En la etapa 2, el OIA coordina con el ODP y el OSCD la valoración de los riesgos del SBIA con la Matriz de Valoración de Riesgos de SBIA (Anexo N.° 2), para medir el impacto del SBIA en los derechos, la autonomía, los datos, la reversibilidad, la escala, la criticidad del proceso y la dependencia de terceros. La Comisión la considera en su opinión. La valoración no cambia la clasificación de riesgo, pero sustenta los ajustes de controles y el rigor de los controles de los SBIA de ejecución (numeral 6.6.5).
-El OIA propone al CGTD el método de valoración de la Matriz, con su escala y su puntuación, que el CGTD aprueba. En la sesión en que propone la presente directiva, el CGTD fija el plazo para presentarlo.
+El OIA propone al CGTD el método de valoración de la Matriz, con su escala y su puntuación, que el CGTD aprueba. En la sesión en que propone la presente directiva, el CGTD fija el plazo para presentarlo. Mientras el CGTD no apruebe el método, los riesgos se valoran criterio por criterio, según los niveles del Anexo N.° 2, sin puntaje total, y se aplica el numeral 6.4.3.
 La gestión de los riesgos de los SBIA se alinea a la NTP-ISO 31000 vigente, de uso obligatorio[^49]. El OIA remite la Matriz aplicada al registro de riesgos del instrumento de gestión de la iniciativa, para que su responsable incorpore los riesgos valorados. Si no hay instrumento, constan en la Matriz aplicada. El OIA incluye en el reporte mensual a la SNAAF los riesgos valorados que afectan los objetivos institucionales, para su gestión en el Sistema de Control Interno.
 6.4.3	Los controles de un SBIA son los que corresponden a su clasificación y naturaleza según los numerales 6.6 a 6.11, y el SBIA los cumple tal como están. Solo admiten estos ajustes:
 Controles compensatorios: cuando un control recae sobre un componente que la SUNAT no controla, como el modelo o la infraestructura de un proveedor. Solo esta razón hace inaplicable un control; el costo o el tiempo, no. La INSI propone controles que cumplen el mismo fin.
