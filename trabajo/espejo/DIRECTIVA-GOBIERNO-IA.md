@@ -1,12 +1,12 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v52_2026-12-28.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v53_2026-12-28.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v52_2026-12-28.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v53_2026-12-28.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **28.12.2026 10:41**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v52_2026-12-28.docx`
+- Última modificación del `.docx`: **28.12.2026 10:52**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v53_2026-12-28.docx`
 - Párrafos: 585
 - Resaltados: {'yellow': 6, 'cyan': 12}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
@@ -473,7 +473,7 @@ La OII promueve que el personal cumpla el Código de Ética de la Función Públ
 6.15	De la articulación con los instrumentos de gestión
 6.15.1	Si una iniciativa, un requerimiento o un proyecto incorpora un componente de IA, la verificación de ese componente ocurre dentro de su instrumento de gestión, como el MGPP, la gestión de la demanda informática, la gestión de proyectos informáticos o el Sistema Nacional de Programación Multianual y Gestión de Inversiones. La Comisión emite su opinión sobre ese componente; si es un SBIA de apoyo, la INSI lo verifica con su aprobación.
 El propietario del caso de uso incorpora la Ficha a la documentación que la normativa vigente exige en el instrumento de gestión. La unidad de la INSI que atiende la iniciativa remite al Coordinador el expediente con la Ficha y recibe la opinión de la Comisión. Si la Comisión necesita más información, el Coordinador la pide directamente al propietario del caso de uso, con copia a esa unidad de la INSI. Si el SBIA no se gestiona con un instrumento de gestión, el propietario del caso de uso presenta la Ficha a la INSI, que la remite al Coordinador.
-La verificación ocurre dentro del flujo del instrumento: no crea una etapa ni una aprobación adicional, ni cambia quién aprueba la iniciativa. La presente directiva no modifica los sistemas administrativos ni las competencias de aprobación que establecen los instrumentos de gestión. El numeral 7.6 encarga adecuar los documentos internos que lo requieren.
+La verificación ocurre dentro del flujo del instrumento: no crea una etapa ni una aprobación adicional, ni cambia quién aprueba la iniciativa. La presente directiva no modifica los sistemas administrativos ni las competencias de aprobación que establecen los instrumentos de gestión.
 La opinión de la Comisión se emite en la etapa 2 sobre la Ficha y el Diseño de Solución Informática, y comprende la pertinencia del uso de IA y la clasificación de riesgo[^121]. En riesgo aceptable no estratégico, la opinión favorable aprueba el caso de uso y su clasificación de riesgo; en riesgo alto y en los estratégicos, es la propuesta al CGTD (numeral 6.2.1). No evalúa el valor, el costo, la prioridad ni la viabilidad presupuestal de la iniciativa, ni sustituye los pronunciamientos de otras unidades. Puede ser favorable; favorable con controles, cuando señala los controles que el SBIA debe cumplir (numeral 6.4.3); o no favorable (numeral 6.2.3). El SBIA de riesgo alto recibe la favorable con controles, salvo que proceda la no favorable.
 La INSI no aprueba el Diseño de Solución Informática de una iniciativa con componente de IA sin la opinión de la Comisión y, en los casos que corresponden al CGTD (numeral 6.2.1), sin su acuerdo.
 La unidad a cargo del instrumento incorpora al expediente de la iniciativa la opinión de la Comisión sobre el componente de IA, o la aprobación de la INSI del SBIA de apoyo, con sus controles.
@@ -488,8 +488,8 @@ El propietario del caso de uso incorpora la Ficha a la documentación del progra
 Si lo identifica en la formulación, la incorpora a la documentación de esa etapa. Si lo identifica en la planificación o la ejecución, la incorpora a la documentación de gestión vigente. Incorporarla no modifica por sí solo el caso de negocio, el plan de gestión ni los compromisos aprobados.
 La Comisión emite su opinión una vez, con el Diseño de Solución Informática en su versión final, y la actualiza solo si después aparece un componente de IA nuevo. Si la INSI advierte un componente no declarado, lo comunica al propietario del caso de uso y a la Comisión.
 El programa o proyecto vincula las aprobaciones, conformidades y constancias del numeral 6.1.1 con el entregable, componente, hito de control o actividad que corresponda. Si no hay un hito, incorpora la evidencia a su documentación antes de continuar. Este vínculo no modifica los hitos, las responsabilidades ni las aprobaciones del MGPP.
-Si una solicitud de cambio incorpora un componente de IA nuevo, su sustento indica la denominación, la finalidad, el propietario del caso de uso y el estado de la Ficha. Los cambios de un SBIA en operación siguen los numerales 6.11.5 y 6.11.6, y requieren solicitud de cambio solo si afectan los compromisos del programa o proyecto.
-Si una materia del numeral 6.15.2 obliga a cambiar el alcance o los plazos, el programa o proyecto lo tramita con una solicitud de cambio.
+Si una solicitud de cambio incorpora un componente de IA nuevo, su sustento indica la denominación, la finalidad, el propietario del caso de uso y el estado de la Ficha. Incluir esta información no exige modificar el formato de la solicitud. La unidad a cargo del programa o proyecto verifica que el sustento la contenga y comunica al propietario del caso de uso que debe cumplir la presente directiva. Los cambios de un SBIA en operación siguen los numerales 6.11.5 y 6.11.6, y requieren solicitud de cambio solo si afectan los compromisos del programa o proyecto.
+Si una materia del numeral 6.15.2 o el retiro de un SBIA obliga a cambiar el alcance o los plazos, el programa o proyecto lo tramita con una solicitud de cambio.
 6.15.6	Si un proyecto de inversión o una inversión de optimización, de ampliación marginal, de reposición o de rehabilitación (IOARR) incorpora un componente de IA, el propietario del caso de uso incorpora la Ficha a la documentación del proyecto o de la IOARR durante su formulación. La Unidad Formuladora considera la opinión de la Comisión como insumo para sustentar la viabilidad del proyecto o la aprobación de la IOARR.
 6.15.7	El SBIA que forma parte de un producto analítico, como un modelo cuyo puntaje muestra un tablero, sigue el ciclo de vida como cualquier otro SBIA. La certificación del producto analítico sigue la normativa de gobierno de datos y analítica y solo procede después de aprobada la etapa 5 del SBIA.
 DISPOSICIONES FINALES
