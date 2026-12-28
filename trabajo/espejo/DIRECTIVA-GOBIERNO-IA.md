@@ -1,14 +1,14 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v53_2026-12-28.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v54_2026-12-28.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v53_2026-12-28.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v54_2026-12-28.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **28.12.2026 10:52**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v53_2026-12-28.docx`
-- Párrafos: 585
-- Resaltados: {'yellow': 6, 'cyan': 12}  ·  amarillo = 1.ª iteración, cian = 2.ª
+- Última modificación del `.docx`: **28.12.2026 15:19**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v54_2026-12-28.docx`
+- Párrafos: 594
+- Resaltados: {'yellow': 6, 'cyan': 21}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
 - Comentarios pendientes en el documento: 0
 
@@ -488,6 +488,15 @@ El propietario del caso de uso incorpora la Ficha a la documentación del progra
 Si lo identifica en la formulación, la incorpora a la documentación de esa etapa. Si lo identifica en la planificación o la ejecución, la incorpora a la documentación de gestión vigente. Incorporarla no modifica por sí solo el caso de negocio, el plan de gestión ni los compromisos aprobados.
 La Comisión emite su opinión una vez, con el Diseño de Solución Informática en su versión final, y la actualiza solo si después aparece un componente de IA nuevo. Si la INSI advierte un componente no declarado, lo comunica al propietario del caso de uso y a la Comisión.
 El programa o proyecto vincula las aprobaciones, conformidades y constancias del numeral 6.1.1 con el entregable, componente, hito de control o actividad que corresponda. Si no hay un hito, incorpora la evidencia a su documentación antes de continuar. Este vínculo no modifica los hitos, las responsabilidades ni las aprobaciones del MGPP.
+Mientras el programa o proyecto esté en gestión, su documentación contiene la evidencia de cada etapa del SBIA:
+Ideación: la Ficha de Definición de Caso de Uso (Anexo N.° 1).
+Evaluación de viabilidad y clasificación de riesgo: la opinión de la Comisión y, en riesgo aceptable, el acuerdo del CGTD.
+Diseño: el Diseño de Solución Informática aprobado y, en riesgo alto, la EIRA y el acuerdo del CGTD.
+Desarrollo o adquisición: la conformidad de la INSI.
+Verificación y validación: los resultados de las pruebas, las conformidades de la INSI y del propietario del caso de uso, el plan de monitoreo aprobado y, en los casos del numeral 6.4.4, la constancia de la Comisión.
+Despliegue: la aprobación de la puesta en producción.
+Operación y monitoreo: los reportes de monitoreo, el registro de incidentes y las decisiones sobre los cambios.
+Retiro: la aprobación de la Comisión y el registro de su ejecución.
 Si una solicitud de cambio incorpora un componente de IA nuevo, su sustento indica la denominación, la finalidad, el propietario del caso de uso y el estado de la Ficha. Incluir esta información no exige modificar el formato de la solicitud. La unidad a cargo del programa o proyecto verifica que el sustento la contenga y comunica al propietario del caso de uso que debe cumplir la presente directiva. Los cambios de un SBIA en operación siguen los numerales 6.11.5 y 6.11.6, y requieren solicitud de cambio solo si afectan los compromisos del programa o proyecto.
 Si una materia del numeral 6.15.2 o el retiro de un SBIA obliga a cambiar el alcance o los plazos, el programa o proyecto lo tramita con una solicitud de cambio.
 6.15.6	Si un proyecto de inversión o una inversión de optimización, de ampliación marginal, de reposición o de rehabilitación (IOARR) incorpora un componente de IA, el propietario del caso de uso incorpora la Ficha a la documentación del proyecto o de la IOARR durante su formulación. La Unidad Formuladora considera la opinión de la Comisión como insumo para sustentar la viabilidad del proyecto o la aprobación de la IOARR.
