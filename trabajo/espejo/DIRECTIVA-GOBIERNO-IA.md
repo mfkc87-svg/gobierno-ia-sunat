@@ -1,12 +1,12 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v55_2026-12-28.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v56_2026-12-28.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v55_2026-12-28.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v56_2026-12-28.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **28.12.2026 16:22**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v55_2026-12-28.docx`
+- Última modificación del `.docx`: **28.12.2026 16:58**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v56_2026-12-28.docx`
 - Párrafos: 594
 - Resaltados: {'yellow': 6, 'cyan': 21}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
@@ -234,7 +234,7 @@ Las responsabilidades que la presente directiva asigna a una unidad de organizac
 5.5.3	En el nivel de negocio están los roles siguientes:
 
 | Rol | Responsabilidades |
-| Propietario del caso de uso | a. Responde por la finalidad, la necesidad, los resultados, los riesgos funcionales, la supervisión humana y el uso adecuado del SBIA (numeral 6.3.1). b. Formula la Ficha de Definición de Caso de Uso, la prioriza con su Superintendencia Nacional Adjunta y la incorpora al instrumento de gestión (numerales 6.1.1 y 6.15). c. Elabora la EIRA con la INSI y responde por su integridad funcional (numeral 6.4.7). d. Define la supervisión humana, la hoja informativa, el etiquetado visible y el tratamiento de los datos personales (numerales 6.7, 6.8.4 y 6.10.1). e. Aplica y declara los controles que recaen sobre el proceso y acepta los riesgos que quedan después de aplicarlos; aprueba el plan de monitoreo con la conformidad de la INSI, mide sus indicadores y reporta al OIA (numerales 6.4.4 y 6.11.3). f. Califica los cambios, trata los hallazgos funcionales y suspende el SBIA ante indicios de uso indebido (numerales 6.4.6, 6.11.4 y 6.11.5). g. Acredita la base legal del uso de información reservada y la autorización para usar contenidos protegidos por el derecho de autor (numerales 6.9.2 y 6.9.3). |
+| Propietario del caso de uso | a. Responde por la finalidad, la necesidad, los resultados, los riesgos funcionales, la supervisión humana y el uso adecuado del SBIA (numeral 6.3.1). b. Formula la Ficha de Definición de Caso de Uso, la prioriza con su Superintendencia Nacional Adjunta y la incorpora al instrumento de gestión (numerales 6.1.1 y 6.15). c. Elabora la EIRA con la INSI y responde por su integridad funcional (numeral 6.4.7). d. Define la supervisión humana, la hoja informativa, el etiquetado visible y el tratamiento de los datos personales (numerales 6.7, 6.8.4 y 6.10.1). e. Aplica y declara los controles que recaen sobre el proceso y, como propietario del riesgo, acepta los riesgos que quedan después de aplicarlos; aprueba el plan de monitoreo con la conformidad de la INSI, mide sus indicadores y reporta al OIA (numerales 6.4.4 y 6.11.3). f. Califica los cambios, trata los hallazgos funcionales y suspende el SBIA ante indicios de uso indebido (numerales 6.4.6, 6.11.4 y 6.11.5). g. Acredita la base legal del uso de información reservada y la autorización para usar contenidos protegidos por el derecho de autor (numerales 6.9.2 y 6.9.3). |
 | Visión de negocio y de gestión: un representante de cada Superintendencia Nacional Adjunta, designado por ella | a. Integra la Comisión y opina sobre los casos de uso de su ámbito: los procesos de su Superintendencia Nacional Adjunta y su impacto en los administrados o en el personal. No sustituye al propietario del caso de uso, a quien el Coordinador convoca cuando la Comisión evalúa su caso de uso. |
 | Integración de programas y proyectos institucionales: OIPPI | a. Promueve una visión integral, sistemática y coordinada, y la reutilización de las soluciones tecnológicas, en el caso de negocio de las iniciativas de SBIA[^12]. b. En los SBIA que forman parte de un programa o proyecto institucional, participa en la evaluación del caso de uso en el ámbito de sus competencias (numeral 5.4.2) y cautela su articulación con el caso de negocio y con los mecanismos de gestión del MGPP. Remite al OIA, en el plazo que fija el CGTD, la información de esos SBIA para la relación de los proyectos de SBIA que este remite al CGTD[^13] y para su seguimiento en el Informe Trimestral de Gobierno de IA[^14]. |
 
