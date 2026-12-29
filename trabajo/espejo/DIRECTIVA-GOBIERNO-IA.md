@@ -1,14 +1,14 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v59_2026-12-29.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v60_2026-12-29.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v59_2026-12-29.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v60_2026-12-29.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **29.12.2026 09:51**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v59_2026-12-29.docx`
-- Párrafos: 594
-- Resaltados: {'yellow': 6, 'cyan': 23}  ·  amarillo = 1.ª iteración, cian = 2.ª
+- Última modificación del `.docx`: **29.12.2026 10:54**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v60_2026-12-29.docx`
+- Párrafos: 597
+- Resaltados: {'yellow': 6, 'cyan': 28}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
 - Comentarios pendientes en el documento: 0
 
@@ -390,7 +390,10 @@ El propietario del caso de uso y las unidades de la INSI comunican los incidente
 Si los datos son de otra unidad, esta da su conformidad para esa finalidad[^79] antes de que el SBIA los use, también si el SBIA agrega la fuente después. Una conformidad puede cubrir varios SBIA con los mismos datos y finalidad, y no hace falta para información ya publicada. Si la unidad no la da, el propietario del caso de uso puede pedir al Coordinador que eleve el caso al CGTD, que decide con opinión del OGD[^80].
 La Ficha no documenta así los datos con que un tercero entrenó un modelo: en riesgo alto, si la SUNAT contrata el modelo, el proveedor entrega la información que exige el numeral 6.13.4.
 6.9.2	Si un SBIA usa información reservada, el propietario del caso de uso determina la base legal de ese uso antes del desarrollo o la adquisición, o antes de que el SBIA la use si esto ocurre en operación[^81], y se ajusta a la opinión vinculante de la INJT o de la INJA, según la materia[^82]. El OIA solicita esa opinión, que puede ser común a varios SBIA con la misma información y finalidad.
-6.9.3	Un SBIA solo usa contenidos protegidos por el derecho de autor, para entrenar o ajustar un modelo o como fuentes de datos que consulta, con autorización de su titular o una norma que lo permita[^83]. El propietario del caso de uso lo acredita antes del uso, con opinión previa de la INALI si el uso tiene sustento en una norma, y comunica esta regla a los usuarios que pueden cargar documentos.
+6.9.3	Un SBIA solo usa contenidos protegidos por el derecho de autor, para entrenar o ajustar un modelo o como fuentes de datos que consulta, en uno de estos casos[^83]:
+El titular lo autoriza. El propietario del caso de uso acredita la autorización antes del uso.
+Una norma lo permite. El propietario del caso de uso acredita el sustento legal antes del uso.
+El propietario del caso de uso comunica esta regla a los usuarios que pueden cargar documentos.
 El SBIA solo usa modelos cuya licencia permite emplearlos para su finalidad y en la forma prevista. La INSI lo acredita antes del uso; en una plataforma aprobada, lo acredita para los modelos de la plataforma, al aprobarla y al incorporar cada modelo nuevo.
 6.9.4	Si existen conjuntos de datos certificados según la normativa de gobierno de datos y analítica, el SBIA los usa como base. Si usa fuentes no certificadas, el propietario del caso de uso lo justifica en el expediente de la etapa 2. En la etapa 2, el OGD opina sobre el uso, la calidad y la representatividad de los datos y, si no hay conjuntos certificados, sobre si son adecuados. La falta de certificación no basta, por sí sola, para usar los datos ni para descartarlos.
 En la etapa 3, el propietario del caso de uso y la INSI fijan los requisitos de calidad de los datos, como su exactitud, completitud, actualidad y representatividad[^84]. La INSI los verifica en la etapa 5.
