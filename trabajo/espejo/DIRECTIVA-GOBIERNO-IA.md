@@ -1,14 +1,14 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v58_2026-12-28.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v59_2026-12-29.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v58_2026-12-28.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v59_2026-12-29.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **28.12.2026 17:14**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-28/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v58_2026-12-28.docx`
+- Última modificación del `.docx`: **29.12.2026 09:51**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v59_2026-12-29.docx`
 - Párrafos: 594
-- Resaltados: {'yellow': 6, 'cyan': 22}  ·  amarillo = 1.ª iteración, cian = 2.ª
+- Resaltados: {'yellow': 6, 'cyan': 23}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
 - Comentarios pendientes en el documento: 0
 
@@ -451,7 +451,7 @@ La INSI conserva el registro de consultas y respuestas de los SBIA de apoyo que 
 6.12.7	Un uso de un servicio de IA del catálogo sigue el ciclo de vida cuando cumple alguna condición del SBIA de análisis o del SBIA de ejecución (numeral 5.1.1). Antes de empezarlo, el propietario del caso de uso lo presenta según el ciclo de vida (numeral 6.15.1), una sola vez por caso de uso, no por persona ni por consulta. Aprobado, el personal que ejecuta el proceso lo aplica. Si una unidad lo usa así sin haberlo presentado, aunque lo use una sola persona, el OIA lo registra y lo regulariza (numeral 6.5.3).
 El servicio de IA que se usa para desarrollar software y que accede a repositorios, entornos de desarrollo u otros sistemas institucionales, o actúa sobre ellos, no es un SBIA de apoyo y sigue el ciclo de vida. El software generado con él no es por eso un SBIA, salvo que incorpore un componente de IA.
 6.13	De la contratación de SBIA
-6.13.1	La unidad que formula los TDR o las EETT para contratar un SBIA incorpora los requisitos no funcionales de su Diseño de Solución Informática aprobado, incluidos los controles de su clasificación y los requisitos de seguridad que propone la INSI. El numeral 6.13 rige también al contratar un componente de IA, como un modelo consumido como servicio o una plataforma de desarrollo de IA[^109].
+6.13.1	La unidad a la que corresponde formular, según la normativa de contrataciones, los TDR o las EETT para contratar un SBIA incorpora los requisitos no funcionales de su Diseño de Solución Informática aprobado, incluidos los controles de su clasificación y los requisitos de seguridad que propone la INSI. El numeral 6.13 rige también al contratar un componente de IA, como un modelo consumido como servicio o una plataforma de desarrollo de IA[^109].
 6.13.2	La unidad incorpora además las cláusulas modelo para la contratación de SBIA, que la INSI formula como encargo (numeral 7.6). Mientras no rijan, incorpora cláusulas sobre:
 Protección de los datos personales y de la información reservada, y transparencia del modelo.
 Comunicación de vulnerabilidades e incidentes, derecho de auditoría y transferencia de conocimiento.
