@@ -1,14 +1,14 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v60_2026-12-29.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v61_2026-12-30.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v60_2026-12-29.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v61_2026-12-30.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **29.12.2026 10:54**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-29/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v60_2026-12-29.docx`
-- Párrafos: 597
-- Resaltados: {'yellow': 6, 'cyan': 28}  ·  amarillo = 1.ª iteración, cian = 2.ª
+- Última modificación del `.docx`: **30.12.2026 16:14**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v61_2026-12-30.docx`
+- Párrafos: 598
+- Resaltados: {'yellow': 6, 'cyan': 30}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
 - Comentarios pendientes en el documento: 0
 
@@ -352,6 +352,7 @@ Si no es publicable, la SUNAT lo comunica a la SGTD con el informe técnico de l
 En los SBIA que el propietario del caso de uso construye en una plataforma aprobada, él cumple esta obligación sobre lo que construye.
 6.6.9	Al aprobar el Diseño de Solución Informática (numeral 6.6.3), la INSI determina, con el OGD, dónde y bajo qué jurisdicción se procesan y almacenan los datos y los modelos del SBIA en cada fase, como el entrenamiento, la inferencia, la telemetría y los respaldos, según la sensibilidad de la información. En el servicio de un tercero, la INSI lo verifica antes de contratar, en su opinión técnica (numeral 6.13.5). Además, rigen las reglas siguientes:
 La información reservada se procesa solo en infraestructura bajo control de la SUNAT (numerales 4.15 y 6.8.3).
+Cuando la información procesada contiene datos personales, la INSI garantiza que su tratamiento se realice a través de puntos de acceso privados o en infraestructura bajo control de la SUNAT, sin acceso directo a los puntos de acceso públicos de los fabricantes de modelos. Si se requiere una excepción, la INSI la sustenta en el Diseño de Solución Informática.
 El contrato del servicio de un tercero identifica a los subencargados, la ubicación del tratamiento y la jurisdicción aplicable (numeral 6.13.2).
 Si el servicio de un tercero procesa datos personales fuera del territorio nacional, la INSI solicita la opinión del ODP (numeral 6.13.5).
 El documento de arquitectura de los SBIA desarrolla los criterios de ubicación y jurisdicción (numeral 7.6).
@@ -464,7 +465,7 @@ Titularidad de los resultados y de los ajustes del modelo hechos para la SUNAT, 
 En riesgo aceptable, la unidad incorpora las cláusulas de transparencia del modelo y de auditoría si la criticidad lo justifica. El propietario del caso de uso o la INSI, cualquiera de ellos, determina la criticidad. Si el proveedor no acepta una de estas cláusulas, la unidad que formula los TDR o las EETT propone controles compensatorios que cumplen el mismo fin y los sustenta en el expediente. La INSI los verifica en su opinión técnica (numeral 6.13.5), y se suman a los controles del SBIA que se verifican en la etapa 5 (numeral 6.4.4). No se compensan la protección de los datos personales y de la información reservada ni los subencargados, que derivan de la ley.
 6.13.3	Los TDR o las EETT incluyen una cláusula que prohíbe al proveedor, a su personal y a sus subencargados usar la información institucional, las instrucciones que la SUNAT les remita y los resultados y registros de interacción para entrenar, ajustar o mejorar sus modelos o para fines ajenos al contrato[^111]. La prohibición no alcanza al ajuste de un modelo objeto del contrato para uso exclusivo de la SUNAT.
 6.13.4	Si el SBIA es de riesgo alto, los TDR o las EETT obligan al proveedor a entregar, antes de la etapa 5 y con cada cambio de versión, la finalidad, las capacidades y las limitaciones del modelo, una descripción general de sus datos de entrenamiento y sus evaluaciones de desempeño y de sesgo[^112]. La obligación no comprende su secreto industrial o comercial[^113]. Si no alcanza para documentar el modelo, la INSI propone un control compensatorio con pruebas propias.
-6.13.5	Antes de contratar un SBIA o de suscribirse a él, la unidad que lo gestiona pide, según corresponda:
+6.13.5	Ninguna unidad formula los TDR o las EETT de un SBIA, lo contrata ni se suscribe a él sin la aprobación previa de la INSI (numerales 6.6.2, 6.6.3 y 6.12.3). Con esa aprobación, y antes de contratar o suscribirse, la unidad a la que corresponde formularlos (numeral 6.13.1) pide, según corresponda:
 La opinión técnica de la INSI, que verifica que los TDR o las EETT incorporan los requisitos y las cláusulas de los numerales anteriores[^114], y la ubicación y la jurisdicción determinadas con el OGD (numeral 6.6.9). Si el servicio de un tercero procesa datos personales fuera del territorio nacional, la INSI solicita además la opinión del ODP[^115].
 En el servicio de un tercero, la opinión de la INALI sobre la compatibilidad de los términos de uso o del convenio con las obligaciones de la SUNAT en materia de datos.
 Si una opinión advierte un incumplimiento o una incompatibilidad, la unidad no contrata mientras subsista.
