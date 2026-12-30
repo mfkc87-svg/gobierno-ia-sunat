@@ -1,12 +1,12 @@
 <!-- ARCHIVO GENERADO POR generar_espejo.py — NO EDITAR A MANO -->
 
-# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v62_2026-12-30.docx
+# Espejo de texto — DIRECTIVA-GOBIERNO-IA-S2B_v63_2026-12-30.docx
 
-> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v62_2026-12-30.docx`, que Mario edita en Word.
+> **Esto no es la fuente de verdad.** La fuente es `Trabajo/[WORK] - Gobierno IA/2026-12-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v63_2026-12-30.docx`, que Mario edita en Word.
 > Este archivo se regenera en cada commit para que claude.ai pueda leer y citar el texto vigente sin que nadie suba el binario. Si lo editas a mano, tu cambio se pierde en la siguiente regeneración.
 
-- Última modificación del `.docx`: **30.12.2026 16:35**
-- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v62_2026-12-30.docx`
+- Última modificación del `.docx`: **30.12.2026 16:39**
+- Archivo fuente: `Trabajo/[WORK] - Gobierno IA/2026-12-30/Directiva/DIRECTIVA-GOBIERNO-IA-S2B_v63_2026-12-30.docx`
 - Párrafos: 598
 - Resaltados: {'yellow': 6, 'cyan': 42}  ·  amarillo = 1.ª iteración, cian = 2.ª
 - Notas al pie: 135
@@ -354,72 +354,72 @@ En los SBIA que el propietario del caso de uso construye en una plataforma aprob
 La información reservada se procesa solo en infraestructura bajo control de la SUNAT (numerales 4.15 y 6.8.3).
 Cuando la información procesada contiene datos personales, la INSI garantiza que su tratamiento se realice a través de puntos de acceso privados o en infraestructura bajo control de la SUNAT, sin acceso directo a los puntos de acceso públicos de los fabricantes de modelos. Si se requiere una excepción, la INSI la sustenta en el Diseño de Solución Informática.
 El contrato del servicio de un tercero identifica a los subencargados, la ubicación del tratamiento y la jurisdicción aplicable (numeral 6.13.2).
-Si el servicio de un tercero procesa datos personales fuera del territorio nacional, la INSI solicita, antes de contratar, la opinión del ODP[^115].
+Si el servicio de un tercero procesa datos personales fuera del territorio nacional, la INSI solicita, antes de contratar, la opinión del ODP[^63].
 El documento de arquitectura de los SBIA desarrolla los criterios de ubicación y jurisdicción (numeral 7.6).
 6.7	De la supervisión humana
-6.7.1	Todo SBIA cuenta con supervisión humana proporcional a su nivel de riesgo[^63]. Es efectiva cuando quien la ejerce recibe información y tiempo suficientes para revisar el resultado e intervenir. Aceptar el resultado sin revisarlo no es supervisión. Las modalidades se suman según el SBIA:
+6.7.1	Todo SBIA cuenta con supervisión humana proporcional a su nivel de riesgo[^64]. Es efectiva cuando quien la ejerce recibe información y tiempo suficientes para revisar el resultado e intervenir. Aceptar el resultado sin revisarlo no es supervisión. Las modalidades se suman según el SBIA:
 Control para detener o modificar el SBIA (human-in-command), en todos los SBIA: un responsable designado por el propietario del caso de uso puede disponer en cualquier momento la desactivación, la suspensión o la modificación del SBIA.
 Monitoreo con capacidad de intervenir (human-on-the-loop), además, en los SBIA de riesgo aceptable que interactúan con el administrado, influyen en su atención o ejecutan acciones: un supervisor monitorea la operación e interviene ante anomalías.
 Validación de cada resultado (human-in-the-loop), además, en los SBIA de riesgo alto: un supervisor valida cada decisión o resultado antes de su ejecución o de su comunicación al administrado.
-6.7.2	El propietario del caso de uso define en la etapa 3 las modalidades y quién ejerce cada una. Garantiza que esas personas cumplan estos requisitos[^64] y lo verifica antes del despliegue, antes de que alguien empiece a supervisar y en la revisión integral del plan de monitoreo:
+6.7.2	El propietario del caso de uso define en la etapa 3 las modalidades y quién ejerce cada una. Garantiza que esas personas cumplan estos requisitos[^65] y lo verifica antes del despliegue, antes de que alguien empiece a supervisar y en la revisión integral del plan de monitoreo:
 Cuenta con las competencias técnicas y funcionales para evaluar los resultados del SBIA.
 Ha recibido capacitación específica sobre el funcionamiento, las limitaciones y los riesgos del SBIA, incluida la prevención de sesgos.
 Dispone de los medios técnicos y la autoridad para detener, corregir o invalidar una decisión del SBIA.
 No está sujeto a incentivos, metas, criterios de evaluación ni sanciones que condicionen su juicio a la aceptación de los resultados del SBIA.
 6.8	De la seguridad y la privacidad de los SBIA
-6.8.1	Los SBIA cumplen la Política de Seguridad de la Información (SGSI-PO-01) y el Manual de Políticas del SGSI (SGSI-MA-03), que alcanzan también a quienes desarrollan un SBIA fuera de la INSI. El jefe de cada unidad asegura su cumplimiento[^65]. Si un SBIA es un activo de información de un proceso comprendido en el alcance del SGSI, también le son exigibles los demás documentos del SGSI.
+6.8.1	Los SBIA cumplen la Política de Seguridad de la Información (SGSI-PO-01) y el Manual de Políticas del SGSI (SGSI-MA-03), que alcanzan también a quienes desarrollan un SBIA fuera de la INSI. El jefe de cada unidad asegura su cumplimiento[^66]. Si un SBIA es un activo de información de un proceso comprendido en el alcance del SGSI, también le son exigibles los demás documentos del SGSI.
 6.8.2	Los SBIA de riesgo alto cuentan, como mínimo, con los controles siguientes, que la presente directiva exige también a los SBIA de riesgo aceptable que interactúan con el administrado, tienen componentes generativos, procesan datos personales o información reservada, o consultan información institucional y además ejecutan acciones:
 Controles de contención de entrada y salida (guardrails).
 Control de acceso basado en roles (RBAC).
 Registro inmutable de auditoría de todas las interacciones.
 Evaluación de las vulnerabilidades propias de la IA y, en riesgo alto, pruebas de ataque simulado (red teaming).
 Tratamiento de los datos personales según su finalidad (numeral 6.8.4) y cifrado de la información, según las políticas del SGSI.
-Estos controles cumplen las medidas del literal a) del artículo 29 del RLIA[^66]; en los demás SBIA, las cumplen la valoración de la Matriz y el análisis de riesgo de la INSI. La opinión de la Comisión puede exigir estos controles en otros SBIA según su valoración en la Matriz. En una plataforma aprobada, la INSI implementa los controles comunes una vez en ella y otorga los accesos a datos y sistemas a solicitud del propietario del caso de uso.
-La INSI formula, como encargo (numeral 7.6)[^67], el documento de seguridad y privacidad de los SBIA[^68]. Este documento establece cómo implementar y verificar estos controles y la periodicidad mínima de las pruebas. Mientras ese documento no rija, la INSI evalúa las vulnerabilidades propias de la IA con marcos reconocidos, como el OWASP Top 10 para aplicaciones LLM.
+Estos controles cumplen las medidas del literal a) del artículo 29 del RLIA[^67]; en los demás SBIA, las cumplen la valoración de la Matriz y el análisis de riesgo de la INSI. La opinión de la Comisión puede exigir estos controles en otros SBIA según su valoración en la Matriz. En una plataforma aprobada, la INSI implementa los controles comunes una vez en ella y otorga los accesos a datos y sistemas a solicitud del propietario del caso de uso.
+La INSI formula, como encargo (numeral 7.6)[^68], el documento de seguridad y privacidad de los SBIA[^69]. Este documento establece cómo implementar y verificar estos controles y la periodicidad mínima de las pruebas. Mientras ese documento no rija, la INSI evalúa las vulnerabilidades propias de la IA con marcos reconocidos, como el OWASP Top 10 para aplicaciones LLM.
 6.8.3	Todo SBIA que procesa información reservada opera solo en infraestructura bajo control de la SUNAT. El entorno de un tercero solo tiene esa condición cuando la INSI lo determina por escrito, con su análisis de seguridad y la opinión vinculante de la INJT o de la INJA, según la materia. La INSI hace esa determinación antes de contratar el servicio de un tercero, al autorizar el uso restringido de un SBIA de apoyo y al aprobar una plataforma.
-6.8.4	Todo SBIA integra la privacidad desde el diseño: usa solo los datos personales que su finalidad necesita y cumple la Ley N.° 29733 y las disposiciones de la Autoridad Nacional de Protección de Datos Personales[^69]. Si no necesita identificar a la persona, los anonimiza[^70]; si necesita relacionar sus datos sin saber quién es, los disocia[^71] o seudonimiza; y solo los trata identificados si atiende a la persona o sustenta una actuación sobre ella[^72].
+6.8.4	Todo SBIA integra la privacidad desde el diseño: usa solo los datos personales que su finalidad necesita y cumple la Ley N.° 29733 y las disposiciones de la Autoridad Nacional de Protección de Datos Personales[^70]. Si no necesita identificar a la persona, los anonimiza[^71]; si necesita relacionar sus datos sin saber quién es, los disocia[^72] o seudonimiza; y solo los trata identificados si atiende a la persona o sustenta una actuación sobre ella[^73].
 El propietario del caso de uso define y justifica la forma de tratamiento en la etapa 3. Si el propietario disocia o seudonimiza los datos, o los trata identificados, el ODP opina y puede emitir una opinión común para varios SBIA con los mismos datos y finalidad.
 6.8.5	El propietario del caso de uso, con la INSI, fija en el plan de monitoreo el plazo de conservación y el momento de eliminación de la información que el SBIA genera o procesa, incluidos sus registros. Si el SBIA interviene en una actuación tributaria o aduanera, el plazo no es menor que el que exige la normativa tributaria o aduanera. El OIA solicita sobre ese plazo la opinión vinculante de la INJT o de la INJA, según la materia.
-La información conservada mantiene su protección: la reserva tributaria[^73], la confidencialidad de la información obtenida para la gestión del riesgo aduanero[^74] y la protección de los datos personales. La INSI respalda esa información y custodia sus medios[^75]. Si la información forma parte de un expediente, se rige por la normativa de gestión documental y archivo.
-6.8.6	Los incidentes asociados a un SBIA, deriven de su diseño, desarrollo, uso o funcionamiento[^76], siguen este tratamiento:
-Los de seguridad de la información y las vulnerabilidades, según el Procedimiento para el registro y atención de incidentes y vulnerabilidades de seguridad de la información (A-03.5.1-PR-003)[^77].
+La información conservada mantiene su protección: la reserva tributaria[^74], la confidencialidad de la información obtenida para la gestión del riesgo aduanero[^75] y la protección de los datos personales. La INSI respalda esa información y custodia sus medios[^76]. Si la información forma parte de un expediente, se rige por la normativa de gestión documental y archivo.
+6.8.6	Los incidentes asociados a un SBIA, deriven de su diseño, desarrollo, uso o funcionamiento[^77], siguen este tratamiento:
+Los de seguridad de la información y las vulnerabilidades, según el Procedimiento para el registro y atención de incidentes y vulnerabilidades de seguridad de la información (A-03.5.1-PR-003)[^78].
 Los demás que ocurren en producción, según el Procedimiento de Gestión de Incidentes (A-03.1.1-PR).
 Los que surgen en el diseño, el desarrollo o las pruebas, dentro del ciclo de vida y antes del hito de la etapa.
 El propietario del caso de uso y las unidades de la INSI comunican los incidentes. En los SBIA de apoyo, la unidad que los usa comunica los incidentes. Si un incidente de los literales b) o c) puede afectar la seguridad de la información, quien lo comunica lo informa también por el canal que establece el procedimiento del literal a). Si la causa es el funcionamiento del SBIA, el propietario del caso de uso y la INSI lo tratan además como hallazgo (numeral 6.11.4). Si el incidente es de seguridad de datos personales o de seguridad digital, quien lo comunica lo informa también al OIA (literal c) de la fila del OIA en el numeral 5.5.5).
 6.9	De los datos para los SBIA
-6.9.1	El propietario del caso de uso documenta en la Ficha, en la etapa 1, los datos que el SBIA usa en su desarrollo, entrenamiento, ajuste, validación u operación, incluidas las fuentes de sus componentes generativos y los datos que leen sus componentes agénticos[^78]: su procedencia y unidad dueña, su finalidad, su base legal, sus restricciones de uso y su calidad. El propietario del caso de uso y la INSI fijan en la etapa 3 sus reglas de conservación y transferencia (numeral 6.8.5).
-Si los datos son de otra unidad, esta da su conformidad para esa finalidad[^79] antes de que el SBIA los use, también si el SBIA agrega la fuente después. Una conformidad puede cubrir varios SBIA con los mismos datos y finalidad, y no hace falta para información ya publicada. Si la unidad no la da, el propietario del caso de uso puede pedir al Coordinador que eleve el caso al CGTD, que decide con opinión del OGD[^80].
+6.9.1	El propietario del caso de uso documenta en la Ficha, en la etapa 1, los datos que el SBIA usa en su desarrollo, entrenamiento, ajuste, validación u operación, incluidas las fuentes de sus componentes generativos y los datos que leen sus componentes agénticos[^79]: su procedencia y unidad dueña, su finalidad, su base legal, sus restricciones de uso y su calidad. El propietario del caso de uso y la INSI fijan en la etapa 3 sus reglas de conservación y transferencia (numeral 6.8.5).
+Si los datos son de otra unidad, esta da su conformidad para esa finalidad[^80] antes de que el SBIA los use, también si el SBIA agrega la fuente después. Una conformidad puede cubrir varios SBIA con los mismos datos y finalidad, y no hace falta para información ya publicada. Si la unidad no la da, el propietario del caso de uso puede pedir al Coordinador que eleve el caso al CGTD, que decide con opinión del OGD[^81].
 La Ficha no documenta así los datos con que un tercero entrenó un modelo: en riesgo alto, si la SUNAT contrata el modelo, el proveedor entrega la información que exige el numeral 6.13.4.
-6.9.2	Si un SBIA usa información reservada, el propietario del caso de uso determina la base legal de ese uso antes del desarrollo o la adquisición, o antes de que el SBIA la use si esto ocurre en operación[^81], y se ajusta a la opinión vinculante de la INJT o de la INJA, según la materia[^82]. El OIA solicita esa opinión, que puede ser común a varios SBIA con la misma información y finalidad.
-6.9.3	Un SBIA solo usa contenidos protegidos por el derecho de autor, para entrenar o ajustar un modelo o como fuentes de datos que consulta, en uno de estos casos[^83]:
+6.9.2	Si un SBIA usa información reservada, el propietario del caso de uso determina la base legal de ese uso antes del desarrollo o la adquisición, o antes de que el SBIA la use si esto ocurre en operación[^82], y se ajusta a la opinión vinculante de la INJT o de la INJA, según la materia[^83]. El OIA solicita esa opinión, que puede ser común a varios SBIA con la misma información y finalidad.
+6.9.3	Un SBIA solo usa contenidos protegidos por el derecho de autor, para entrenar o ajustar un modelo o como fuentes de datos que consulta, en uno de estos casos[^84]:
 El titular lo autoriza. El propietario del caso de uso acredita la autorización antes del uso.
 Una norma lo permite. El propietario del caso de uso acredita el sustento legal antes del uso.
 El propietario del caso de uso comunica esta regla a los usuarios que pueden cargar documentos.
 El SBIA solo usa modelos cuya licencia permite emplearlos para su finalidad y en la forma prevista. La INSI lo acredita antes del uso; en una plataforma aprobada, lo acredita para los modelos de la plataforma, al aprobarla y al incorporar cada modelo nuevo.
 6.9.4	Si existen conjuntos de datos certificados según la normativa de gobierno de datos y analítica, el SBIA los usa como base. Si usa fuentes no certificadas, el propietario del caso de uso lo justifica en el expediente de la etapa 2. En la etapa 2, el OGD opina sobre el uso, la calidad y la representatividad de los datos y, si no hay conjuntos certificados, sobre si son adecuados. La falta de certificación no basta, por sí sola, para usar los datos ni para descartarlos.
-En la etapa 3, el propietario del caso de uso y la INSI fijan los requisitos de calidad de los datos, como su exactitud, completitud, actualidad y representatividad[^84]. La INSI los verifica en la etapa 5.
-6.9.5	Los conjuntos de datos institucionales de alto valor se ponen a disposición de quienes desarrollan SBIA, a través del CND[^85], según la normativa de gobierno de datos y analítica. Mientras esa normativa no regule la materia, el OGD define los criterios de calificación[^86], identifica cada año, con las unidades dueñas, los conjuntos que califican y propone al CGTD su publicación, con la opinión vinculante de la INJT o de la INJA, según la materia[^87], y la del ODP.
+En la etapa 3, el propietario del caso de uso y la INSI fijan los requisitos de calidad de los datos, como su exactitud, completitud, actualidad y representatividad[^85]. La INSI los verifica en la etapa 5.
+6.9.5	Los conjuntos de datos institucionales de alto valor se ponen a disposición de quienes desarrollan SBIA, a través del CND[^86], según la normativa de gobierno de datos y analítica. Mientras esa normativa no regule la materia, el OGD define los criterios de calificación[^87], identifica cada año, con las unidades dueñas, los conjuntos que califican y propone al CGTD su publicación, con la opinión vinculante de la INJT o de la INJA, según la materia[^88], y la del ODP.
 6.10	De la transparencia y la rendición de cuentas
 6.10.1	Los SBIA de riesgo alto cuentan con:
-Una hoja informativa, que explica al usuario, sea administrado o colaborador de la SUNAT, de forma clara y sencilla[^88], su finalidad, sus funcionalidades, el tipo de decisiones en que interviene y sus limitaciones. Se puede consultar antes de usarlo. La INSI define su formato en el documento de arquitectura de los SBIA (numeral 7.6).
-Un etiquetado visible, que avisa del uso de IA[^89].
+Una hoja informativa, que explica al usuario, sea administrado o colaborador de la SUNAT, de forma clara y sencilla[^89], su finalidad, sus funcionalidades, el tipo de decisiones en que interviene y sus limitaciones. Se puede consultar antes de usarlo. La INSI define su formato en el documento de arquitectura de los SBIA (numeral 7.6).
+Un etiquetado visible, que avisa del uso de IA[^90].
 También llevan etiquetado visible los SBIA que interactúan directamente con el administrado o le entregan contenido generado sin revisión previa de un colaborador de la SUNAT. El propietario del caso de uso define la hoja y el etiquetado en la etapa 3.
-6.10.2	El funcionario o servidor competente[^90] adopta toda decisión institucional en que interviene un SBIA y la sustenta con su propio análisis: no basta remitir al resultado del SBIA ni reproducirlo. Quien revisa o aprueba el documento que la sustenta verifica que contenga ese análisis. Si la acción de un SBIA de ejecución es una decisión institucional, el funcionario o servidor competente la adopta antes de que el SBIA la ejecute y responde por ella, aunque en el flujo intervengan otras personas.
+6.10.2	El funcionario o servidor competente[^91] adopta toda decisión institucional en que interviene un SBIA y la sustenta con su propio análisis: no basta remitir al resultado del SBIA ni reproducirlo. Quien revisa o aprueba el documento que la sustenta verifica que contenga ese análisis. Si la acción de un SBIA de ejecución es una decisión institucional, el funcionario o servidor competente la adopta antes de que el SBIA la ejecute y responde por ella, aunque en el flujo intervengan otras personas.
 6.10.3	Los SBIA de riesgo alto cuentan con mecanismos de explicabilidad, de uso interno, que permiten comprender los criterios y factores que influyeron en cada resultado. La INSI elabora y actualiza la documentación del modelo antes del despliegue.
-La persona, natural o jurídica, afectada por una decisión institucional en que interviene un SBIA de riesgo alto tiene derecho a su explicación[^91], en lenguaje accesible: las normas que sustentan la decisión y los hechos o datos sobre la persona que fueron determinantes, para que pueda cuestionarlos o pedir su corrección[^92]. El propietario del caso de uso define en la EIRA qué información recibe la persona. La unidad responsable de la actuación da la explicación al emitir la decisión, como parte de su sustento, y después, si la persona la pide, dentro del mismo procedimiento, sin abrir un trámite distinto.
-6.10.4	La hoja informativa y la explicación no comprenden el funcionamiento interno del SBIA, como su modelo, código, parámetros, umbrales o reglas de detección; la información reservada[^93]; los datos de otras personas; la información amparada por la propiedad intelectual o el secreto industrial y comercial[^94]; ni la que puede afectar la seguridad del SBIA. Si uno de estos límites impide explicar un factor clave, la explicación lo indica y señala la norma que lo sustenta.
-El funcionario responsable atiende las solicitudes de acceso a la información pública sobre un SBIA según la normativa de transparencia y acceso a la información pública y sus excepciones[^95]. Recaba la opinión del propietario del caso de uso y de la INSI y, si puede comprender información reservada, la opinión vinculante de la INJT o de la INJA, según la materia.
-6.10.5	Dentro de los treinta (30) días calendario siguientes al cierre de cada trimestre, el OIA presenta al CGTD el Informe Trimestral de Gobierno de IA, con el estado del Inventario y del catálogo institucional, el avance de los proyectos de SBIA del Portafolio de Proyectos del PGD, los incidentes, los resultados del monitoreo con sus métricas, los de las pruebas de seguridad, los ajustes de controles aprobados, los tiempos de atención de las opiniones de la Comisión y el avance de la capacitación y de los encargos. Con los cuatro primeros informes, propone al CGTD los indicadores de desempeño del Gobierno de IA y sus metas, que el CGTD aprueba. El informe del cuarto trimestre incluye la evaluación del cumplimiento de la Política institucional de IA, para que el CGTD ejerza el encargo del artículo 2 de la Resolución de Superintendencia N.° 000144-2026/SUNAT[^96].
+La persona, natural o jurídica, afectada por una decisión institucional en que interviene un SBIA de riesgo alto tiene derecho a su explicación[^92], en lenguaje accesible: las normas que sustentan la decisión y los hechos o datos sobre la persona que fueron determinantes, para que pueda cuestionarlos o pedir su corrección[^93]. El propietario del caso de uso define en la EIRA qué información recibe la persona. La unidad responsable de la actuación da la explicación al emitir la decisión, como parte de su sustento, y después, si la persona la pide, dentro del mismo procedimiento, sin abrir un trámite distinto.
+6.10.4	La hoja informativa y la explicación no comprenden el funcionamiento interno del SBIA, como su modelo, código, parámetros, umbrales o reglas de detección; la información reservada[^94]; los datos de otras personas; la información amparada por la propiedad intelectual o el secreto industrial y comercial[^95]; ni la que puede afectar la seguridad del SBIA. Si uno de estos límites impide explicar un factor clave, la explicación lo indica y señala la norma que lo sustenta.
+El funcionario responsable atiende las solicitudes de acceso a la información pública sobre un SBIA según la normativa de transparencia y acceso a la información pública y sus excepciones[^96]. Recaba la opinión del propietario del caso de uso y de la INSI y, si puede comprender información reservada, la opinión vinculante de la INJT o de la INJA, según la materia.
+6.10.5	Dentro de los treinta (30) días calendario siguientes al cierre de cada trimestre, el OIA presenta al CGTD el Informe Trimestral de Gobierno de IA, con el estado del Inventario y del catálogo institucional, el avance de los proyectos de SBIA del Portafolio de Proyectos del PGD, los incidentes, los resultados del monitoreo con sus métricas, los de las pruebas de seguridad, los ajustes de controles aprobados, los tiempos de atención de las opiniones de la Comisión y el avance de la capacitación y de los encargos. Con los cuatro primeros informes, propone al CGTD los indicadores de desempeño del Gobierno de IA y sus metas, que el CGTD aprueba. El informe del cuarto trimestre incluye la evaluación del cumplimiento de la Política institucional de IA, para que el CGTD ejerza el encargo del artículo 2 de la Resolución de Superintendencia N.° 000144-2026/SUNAT[^97].
 Con esos informes, el OIA prepara la sección sobre el Gobierno de IA del informe de seguimiento del PGD.
 6.11	Del monitoreo, la auditoría y los cambios
-6.11.1	Todo SBIA incorpora medidas proporcionales para prevenir, detectar y corregir resultados discriminatorios o sesgados[^97]. En la etapa 3 (diseño):
+6.11.1	Todo SBIA incorpora medidas proporcionales para prevenir, detectar y corregir resultados discriminatorios o sesgados[^98]. En la etapa 3 (diseño):
 El propietario del caso de uso y la INSI definen esas medidas, a partir de la opinión del OGD y, en riesgo alto, de la EIRA.
 En riesgo alto, el propietario del caso de uso, con el soporte técnico de la INSI, identifica en la EIRA los grupos de personas que pueden resultar afectados por los resultados del SBIA y las diferencias de trato entre ellos que no tienen justificación.
 El propietario del caso de uso, en coordinación con quien desarrolla el SBIA, propone en la EIRA el criterio de sesgo. El criterio fija la métrica que se mide en cada grupo, como la tasa de error, y el umbral, que es la diferencia máxima que se acepta entre los grupos.
 En riesgo aceptable, la Comisión puede exigir en su opinión que el propietario del caso de uso defina los grupos y el criterio de sesgo, con el soporte técnico de la INSI.
-En la etapa 5 (verificación y validación), la unidad de la INSI que desarrolla el SBIA o, en una plataforma, el propietario del caso de uso evalúa el sesgo con el criterio definido en la etapa 3[^98]. La INSI verifica la evaluación mediante una unidad distinta de la que desarrolla el SBIA[^99].
+En la etapa 5 (verificación y validación), la unidad de la INSI que desarrolla el SBIA o, en una plataforma, el propietario del caso de uso evalúa el sesgo con el criterio definido en la etapa 3[^99]. La INSI verifica la evaluación mediante una unidad distinta de la que desarrolla el SBIA[^100].
 Las diferencias que resultan de aplicar la norma tributaria o aduanera vigente no constituyen sesgo si el propietario del caso de uso las identifica en la etapa 3 y quedan trazadas en las reglas de negocio del SBIA. Lo dispuesto sobre grupos y evaluación de sesgo no rige si los resultados del SBIA no se refieren a personas ni pueden afectarlas directa o indirectamente. El propietario del caso de uso sustenta esa condición en la etapa 3.
-6.11.2	La INSI conduce el control y aseguramiento de la calidad de los SBIA[^100] y los verifica con pruebas funcionales y no funcionales[^101], mediante una unidad distinta de la que los desarrolla. También hace el análisis de riesgo y las pruebas de vulnerabilidad[^102] y, en riesgo alto, las de ataque simulado[^103], antes del despliegue y durante la operación. En el servicio de un tercero, la INSI prueba lo que la SUNAT controla, como la integración, y en una plataforma, lo propio de cada SBIA.
+6.11.2	La INSI conduce el control y aseguramiento de la calidad de los SBIA[^101] y los verifica con pruebas funcionales y no funcionales[^102], mediante una unidad distinta de la que los desarrolla. También hace el análisis de riesgo y las pruebas de vulnerabilidad[^103] y, en riesgo alto, las de ataque simulado[^104], antes del despliegue y durante la operación. En el servicio de un tercero, la INSI prueba lo que la SUNAT controla, como la integración, y en una plataforma, lo propio de cada SBIA.
 Mientras no rija el documento de seguridad y privacidad de los SBIA, la INSI repite las pruebas de seguridad al menos una vez al año en los SBIA de riesgo alto y, en los demás SBIA, con cada cambio (numeral 6.11.5).
 Estas pruebas y el monitoreo cumplen las auditorías de seguridad digital del literal c) del artículo 29 del RLIA. La metodología del ciclo de vida fija los tipos y las técnicas de las pruebas funcionales y no funcionales según el nivel de riesgo y los de la validación del modelo, y el documento de seguridad y privacidad de los SBIA, los de las pruebas de seguridad (numeral 7.6).
 6.11.3	Todo SBIA en operación sigue su plan de monitoreo, que rige desde la puesta en producción. El propietario del caso de uso lo formula con la INSI en la etapa 5. El propietario del caso de uso lo aprueba con la conformidad de la INSI; en los casos del numeral 6.4.4, la Comisión lo revisa como parte de la evidencia. El plan fija los indicadores, como los de desempeño, deriva, sesgo, intervención humana y uso irregular (numeral 6.11.4), con sus umbrales y acciones, y la medida de mejora de la Ficha. El propietario del caso de uso mide los indicadores, con apoyo de la INSI, y reporta sus resultados al OIA.
@@ -446,27 +446,27 @@ El código fuente de sistemas institucionales, también al generarlo o modificar
 Si quien usa el SBIA de apoyo no conoce la clasificación de la información, la trata como información protegida por defecto.
 Es de uso restringido el empleo de un SBIA de apoyo con información protegida. Todo otro empleo es de uso general, como elaborar borradores, resumir, traducir u organizar información, apoyar la investigación, generar ideas o revisar el estilo y la redacción.
 La INSI administra y publica el catálogo institucional de SBIA de apoyo autorizados. Para cada uno, el catálogo indica su finalidad y su alcance, los usos restringidos autorizados y la fecha de su última revisión o de su baja.
-6.12.3	Todo SBIA de apoyo, contratado, suscrito, instalado o gratuito, requiere la aprobación previa de la INSI[^104], que lo registra en el catálogo; si una unidad lo usa sin aprobación, deja de usarlo hasta obtenerla. La unidad que lo necesita lo solicita a la INSI (numeral 7.6), sin Ficha, con la declaración del titular de la unidad de que esta lo usará solo en las tareas indicadas y no para concluir sobre el fondo de los asuntos.
+6.12.3	Todo SBIA de apoyo, contratado, suscrito, instalado o gratuito, requiere la aprobación previa de la INSI[^105], que lo registra en el catálogo; si una unidad lo usa sin aprobación, deja de usarlo hasta obtenerla. La unidad que lo necesita lo solicita a la INSI (numeral 7.6), sin Ficha, con la declaración del titular de la unidad de que esta lo usará solo en las tareas indicadas y no para concluir sobre el fondo de los asuntos.
 La INSI verifica primero que el uso es de apoyo. Si el uso cumple alguna condición del SBIA de análisis o del SBIA de ejecución, sigue el ciclo de vida (numeral 6.12.7). Si la INSI duda, pide a la Comisión que lo determine. Luego verifica la finalidad con el análisis de riesgo que hace una vez por cada SBIA de apoyo. No lo aprueba si su finalidad es un uso indebido ni, como SBIA de apoyo, si es de riesgo alto. En el uso restringido, resuelve con la verificación del numeral siguiente, y comunica el resultado a la unidad y al OIA.
-6.12.4	Antes de autorizar un uso restringido o de ampliar su alcance, la INSI verifica: si el SBIA de apoyo procesa información reservada, que funciona en infraestructura bajo control de la SUNAT (numeral 6.8.3); si trata datos personales, que se adecúa a la Ley N.° 29733, con la opinión del ODP; y si trata información clasificada como confidencial o restringida según el Manual de Políticas del SGSI (SGSI-MA-03) o código fuente, que se ajusta a ese manual[^105].
+6.12.4	Antes de autorizar un uso restringido o de ampliar su alcance, la INSI verifica: si el SBIA de apoyo procesa información reservada, que funciona en infraestructura bajo control de la SUNAT (numeral 6.8.3); si trata datos personales, que se adecúa a la Ley N.° 29733, con la opinión del ODP; y si trata información clasificada como confidencial o restringida según el Manual de Políticas del SGSI (SGSI-MA-03) o código fuente, que se ajusta a ese manual[^106].
 6.12.5	La INSI revisa periódicamente el catálogo y da de baja el SBIA de apoyo, un uso restringido o parte de su alcance si deja de cumplir las condiciones de su aprobación o la unidad ya no lo necesita.
-La INSI conserva el registro de consultas y respuestas de los SBIA de apoyo que administra, en la medida en que el SBIA lo permita[^106]. También revisa ese registro por muestreo para detectar usos no autorizados[^107] y comunica lo que advierta al OIA y al jefe de la unidad de quien hizo la consulta. El jefe lo trata como uso irregular (numeral 6.12.1). El catálogo informa a los usuarios que sus consultas se registran y pueden revisarse.
-6.12.6	Los SBIA de apoyo instalados en los equipos de cómputo o la infraestructura tecnológica de la SUNAT constan además en el inventario de software y se rigen por el Procedimiento para el Registro, Control y Retiro de Software de la SUNAT (A-03.3.2-PR-01). La INSI[^108] administra ese inventario. Los SBIA de apoyo consumidos como servicio se registran y se dan de baja según ese procedimiento, que la INSI adecúa (numeral 7.6).
+La INSI conserva el registro de consultas y respuestas de los SBIA de apoyo que administra, en la medida en que el SBIA lo permita[^107]. También revisa ese registro por muestreo para detectar usos no autorizados[^108] y comunica lo que advierta al OIA y al jefe de la unidad de quien hizo la consulta. El jefe lo trata como uso irregular (numeral 6.12.1). El catálogo informa a los usuarios que sus consultas se registran y pueden revisarse.
+6.12.6	Los SBIA de apoyo instalados en los equipos de cómputo o la infraestructura tecnológica de la SUNAT constan además en el inventario de software y se rigen por el Procedimiento para el Registro, Control y Retiro de Software de la SUNAT (A-03.3.2-PR-01). La INSI[^109] administra ese inventario. Los SBIA de apoyo consumidos como servicio se registran y se dan de baja según ese procedimiento, que la INSI adecúa (numeral 7.6).
 6.12.7	Un uso de un servicio de IA del catálogo sigue el ciclo de vida cuando cumple alguna condición del SBIA de análisis o del SBIA de ejecución (numeral 5.1.1). Antes de empezarlo, el propietario del caso de uso lo presenta según el ciclo de vida (numeral 6.15.1), una sola vez por caso de uso, no por persona ni por consulta. Aprobado, el personal que ejecuta el proceso lo aplica. Si una unidad lo usa así sin haberlo presentado, aunque lo use una sola persona, el OIA lo registra y lo regulariza (numeral 6.5.3).
 El servicio de IA que se usa para desarrollar software y que accede a repositorios, entornos de desarrollo u otros sistemas institucionales, o actúa sobre ellos, no es un SBIA de apoyo y sigue el ciclo de vida. El software generado con él no es por eso un SBIA, salvo que incorpore un componente de IA.
 6.13	De la contratación de SBIA
-6.13.1	La INSI incorpora en los TDR o las EETT para contratar un SBIA los requisitos no funcionales de su Diseño de Solución Informática aprobado, incluidos los controles de su clasificación y los requisitos de seguridad. El numeral 6.13 rige también al contratar un componente de IA, como un modelo consumido como servicio o una plataforma de desarrollo de IA[^109].
+6.13.1	La INSI incorpora en los TDR o las EETT para contratar un SBIA los requisitos no funcionales de su Diseño de Solución Informática aprobado, incluidos los controles de su clasificación y los requisitos de seguridad. El numeral 6.13 rige también al contratar un componente de IA, como un modelo consumido como servicio o una plataforma de desarrollo de IA[^110].
 6.13.2	La INSI incorpora además las cláusulas modelo para la contratación de SBIA, que ella misma formula como encargo (numeral 7.6). Mientras no rijan, incorpora cláusulas sobre:
 Protección de los datos personales y de la información reservada, y transparencia del modelo.
 Comunicación de vulnerabilidades e incidentes, derecho de auditoría y transferencia de conocimiento.
-Subencargados del tratamiento identificados en el contrato, sin que el proveedor agregue otros sin autorización previa[^110], y ubicación del tratamiento y jurisdicción aplicable.
+Subencargados del tratamiento identificados en el contrato, sin que el proveedor agregue otros sin autorización previa[^111], y ubicación del tratamiento y jurisdicción aplicable.
 Cambios de versión del modelo, conservación y eliminación de la información, y continuidad y salida.
 Titularidad de los resultados y de los ajustes del modelo hechos para la SUNAT, licencias de los modelos y, si el SBIA ejecuta acciones, sus permisos, límites y registro.
 En riesgo aceptable, la INSI incorpora las cláusulas de transparencia del modelo y de auditoría si la criticidad lo justifica. El propietario del caso de uso o la INSI, cualquiera de ellos, determina la criticidad. Si el proveedor no acepta una de estas cláusulas, la INSI propone controles compensatorios que cumplen el mismo fin y los sustenta en el expediente. Esos controles se suman a los controles del SBIA que se verifican en la etapa 5 (numeral 6.4.4). No se compensan la protección de los datos personales y de la información reservada ni los subencargados, que derivan de la ley.
-6.13.3	Los TDR o las EETT incluyen una cláusula que prohíbe al proveedor, a su personal y a sus subencargados usar la información institucional, las instrucciones que la SUNAT les remita y los resultados y registros de interacción para entrenar, ajustar o mejorar sus modelos o para fines ajenos al contrato[^111]. La prohibición no alcanza al ajuste de un modelo objeto del contrato para uso exclusivo de la SUNAT.
-6.13.4	Si el SBIA es de riesgo alto, los TDR o las EETT obligan al proveedor a entregar, antes de la etapa 5 y con cada cambio de versión, la finalidad, las capacidades y las limitaciones del modelo, una descripción general de sus datos de entrenamiento y sus evaluaciones de desempeño y de sesgo[^112]. La obligación no comprende su secreto industrial o comercial[^113]. Si no alcanza para documentar el modelo, la INSI propone un control compensatorio con pruebas propias.
+6.13.3	Los TDR o las EETT incluyen una cláusula que prohíbe al proveedor, a su personal y a sus subencargados usar la información institucional, las instrucciones que la SUNAT les remita y los resultados y registros de interacción para entrenar, ajustar o mejorar sus modelos o para fines ajenos al contrato[^112]. La prohibición no alcanza al ajuste de un modelo objeto del contrato para uso exclusivo de la SUNAT.
+6.13.4	Si el SBIA es de riesgo alto, los TDR o las EETT obligan al proveedor a entregar, antes de la etapa 5 y con cada cambio de versión, la finalidad, las capacidades y las limitaciones del modelo, una descripción general de sus datos de entrenamiento y sus evaluaciones de desempeño y de sesgo[^113]. La obligación no comprende su secreto industrial o comercial[^114]. Si no alcanza para documentar el modelo, la INSI propone un control compensatorio con pruebas propias.
 6.13.5	La unidad que necesita un SBIA presenta su caso de uso a la INSI para su evaluación (numerales 6.12.3 y 6.15.1). No formula los TDR ni las EETT, no contrata ni se suscribe por su cuenta.
-Si la INSI aprueba la solución (numerales 6.6.2, 6.6.3 y 6.12.3), formula los TDR o las EETT como área técnica estratégica[^114].
+Si la INSI aprueba la solución (numerales 6.6.2, 6.6.3 y 6.12.3), formula los TDR o las EETT como área técnica estratégica[^115].
 Antes de contratar el servicio de un tercero o de suscribirse a él, la INSI verifica que cumple el numeral 6.6.9 y solicita la opinión de la INALI sobre la compatibilidad de los términos de uso o del convenio con las obligaciones de la SUNAT en materia de datos.
 Si la INSI advierte un incumplimiento o una incompatibilidad, no continúa con la contratación mientras subsista.
 6.14	De la capacitación, la ética y la integridad
@@ -739,59 +739,59 @@ Cada llamada `[^n]` del texto remite a la nota `[^n]` de esta lista. Las citas n
 [^60]: Literal c) del artículo 309 de la Sección Segunda del ROF.
 [^61]: Numeral 28.8 del artículo 28 del RLIA.
 [^62]: Artículo 85 del TUO del Código Tributario.
-[^63]: Literal h) del artículo 7 del RLIA.
-[^64]: Numeral 28.11 del artículo 28 del RLIA.
-[^65]: Numeral 5.4, literal b), del Manual de Políticas del Sistema de Gestión de Seguridad de la Información (SGSI-MA-03).
-[^66]: Artículo 29 del RLIA.
-[^67]: Sexta Disposición Complementaria Final del RLIA.
-[^68]: Literales a), c) y e) del artículo 289 de la Sección Segunda del ROF.
-[^69]: Artículo 26 del RLIA.
-[^70]: Literal b) del artículo 29 del RLIA.
-[^71]: Numerales 14 y 15 del artículo 2 de la Ley N.° 29733.
-[^72]: Artículo 7 y numeral 1 del artículo 14 de la Ley N.° 29733.
-[^73]: Artículo 85 del TUO del Código Tributario.
-[^74]: Artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
-[^75]: Literal b) del artículo 311 de la Sección Segunda del ROF.
-[^76]: Literal d) del artículo 29 del RLIA.
+[^63]: Artículo 15 de la Ley N.° 29733.
+[^64]: Literal h) del artículo 7 del RLIA.
+[^65]: Numeral 28.11 del artículo 28 del RLIA.
+[^66]: Numeral 5.4, literal b), del Manual de Políticas del Sistema de Gestión de Seguridad de la Información (SGSI-MA-03).
+[^67]: Artículo 29 del RLIA.
+[^68]: Sexta Disposición Complementaria Final del RLIA.
+[^69]: Literales a), c) y e) del artículo 289 de la Sección Segunda del ROF.
+[^70]: Artículo 26 del RLIA.
+[^71]: Literal b) del artículo 29 del RLIA.
+[^72]: Numerales 14 y 15 del artículo 2 de la Ley N.° 29733.
+[^73]: Artículo 7 y numeral 1 del artículo 14 de la Ley N.° 29733.
+[^74]: Artículo 85 del TUO del Código Tributario.
+[^75]: Artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
+[^76]: Literal b) del artículo 311 de la Sección Segunda del ROF.
 [^77]: Literal d) del artículo 29 del RLIA.
-[^78]: Controles A.4.3, A.7.3 y A.7.5 del Anexo A de la NTP-ISO/IEC 42001:2025, de uso obligatorio para el desarrollo de SBIA según el numeral 28.2 del artículo 28 del RLIA.
-[^79]: Numeral 68.5 del artículo 68 del Decreto Supremo N.° 029-2021-PCM.
-[^80]: Numeral 68.1 del artículo 68 del Decreto Supremo N.° 029-2021-PCM.
-[^81]: Artículo 85 del TUO del Código Tributario y artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
-[^82]: Artículo 54 y literal c) del artículo 55 de la Sección Primera del ROF; artículo 62 y literales c) y d) del artículo 63 de la Sección Primera del ROF.
-[^83]: Literal d) del artículo 7 del RLIA.
-[^84]: Literal h) del artículo 7 del RLIA y control A.7.4 del Anexo A de la NTP-ISO/IEC 42001:2025.
-[^85]: Numeral 28.7 del artículo 28 del RLIA.
-[^86]: Numeral 68.2 del artículo 68 del Decreto Supremo N.° 029-2021-PCM.
-[^87]: Artículo 85 del TUO del Código Tributario y artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
-[^88]: Numerales 25.1 y 25.2 del artículo 25 del RLIA.
-[^89]: Numeral 25.2 del artículo 25 del RLIA.
-[^90]: Artículo 23 de la Ley N.° 29733 y literal h) del artículo 7 del RLIA.
-[^91]: Numeral 25.3 del artículo 25 del RLIA.
-[^92]: Artículos 20 y 23 de la Ley N.° 29733.
-[^93]: Artículo 85 del TUO del Código Tributario y artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
-[^94]: Numeral 25.1 del artículo 25 del RLIA.
-[^95]: Texto Único Ordenado de la Ley N.° 27806, Ley de Transparencia y Acceso a la Información Pública, aprobado por Decreto Supremo N.° 021-2019-JUS.
-[^96]: Literal a) del numeral 10.2 del artículo 10 de la Directiva N.° 002-2026-PCM/SGTD.
-[^97]: Literal a) del artículo 7 del RLIA y compromiso 6 de la Política institucional de IA.
-[^98]: Literal b) del artículo 6 y numeral 30.2 del artículo 30 del RLIA.
-[^99]: Literal a) del artículo 303 de la Sección Segunda del ROF.
-[^100]: Artículo 123 y literal a) del artículo 124 de la Sección Segunda del ROF.
-[^101]: Artículo 302 y literal a) del artículo 303 de la Sección Segunda del ROF.
-[^102]: Literal b) del artículo 289 de la Sección Segunda del ROF.
-[^103]: Literal d) del artículo 289 de la Sección Segunda del ROF.
-[^104]: Literal c) del artículo 126 de la Sección Segunda del ROF.
-[^105]: Artículo 129 y literales b) y c) del artículo 130 de la Sección Segunda del ROF.
-[^106]: Literal a) del artículo 128 de la Sección Segunda del ROF.
-[^107]: Literal c) del artículo 289 de la Sección Segunda del ROF, y literal b) del numeral 8.6 y literal b) del numeral 8.15 del Manual de Políticas del SGSI (SGSI-MA-03).
-[^108]: Literal b) del artículo 313 y literal e) del artículo 315 de la Sección Segunda del ROF.
-[^109]: Control A.10.3 del Anexo A de la NTP-ISO/IEC 42001:2025, de uso obligatorio para el desarrollo de SBIA según el numeral 28.2 del artículo 28 del RLIA. Su guía de implementación (B.10.3) comprende a los proveedores de modelos y de otros componentes, además del sistema completo.
-[^110]: Numeral 1 del artículo 29 y artículo 32 del Reglamento de la Ley N.° 29733, aprobado por Decreto Supremo N.° 016-2024-JUS.
-[^111]: Para la información sujeta a reserva tributaria, la prohibición se sustenta en el artículo 85 del TUO del Código Tributario, que extiende la obligación de mantener la reserva a quienes accedan a esa información; para la información obtenida para la gestión del riesgo aduanero, en el artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053; y para los datos personales, en el artículo 30 de la Ley N.° 29733, que prohíbe a quien presta servicios de tratamiento por cuenta de terceros aplicarlos o usarlos con un fin distinto al que figura en el contrato o convenio.
-[^112]: Numeral 31.1 del artículo 31 del RLIA. Ese numeral, que forma parte de las obligaciones de las organizaciones del sector privado, obliga al desarrollador o implementador de un sistema de riesgo alto a mantener un registro actualizado sobre esas materias. Se toma como referencia del contenido de la documentación; la obligación del proveedor frente a la SUNAT deriva del contrato.
-[^113]: El numeral 25.1 del artículo 25 del RLIA reconoce el respeto del secreto industrial y comercial al regular la transparencia algorítmica hacia el usuario. Se toma como referencia.
-[^114]: Literal e) del artículo 126 de la Sección Segunda del ROF.
-[^115]: Artículo 15 de la Ley N.° 29733.
+[^78]: Literal d) del artículo 29 del RLIA.
+[^79]: Controles A.4.3, A.7.3 y A.7.5 del Anexo A de la NTP-ISO/IEC 42001:2025, de uso obligatorio para el desarrollo de SBIA según el numeral 28.2 del artículo 28 del RLIA.
+[^80]: Numeral 68.5 del artículo 68 del Decreto Supremo N.° 029-2021-PCM.
+[^81]: Numeral 68.1 del artículo 68 del Decreto Supremo N.° 029-2021-PCM.
+[^82]: Artículo 85 del TUO del Código Tributario y artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
+[^83]: Artículo 54 y literal c) del artículo 55 de la Sección Primera del ROF; artículo 62 y literales c) y d) del artículo 63 de la Sección Primera del ROF.
+[^84]: Literal d) del artículo 7 del RLIA.
+[^85]: Literal h) del artículo 7 del RLIA y control A.7.4 del Anexo A de la NTP-ISO/IEC 42001:2025.
+[^86]: Numeral 28.7 del artículo 28 del RLIA.
+[^87]: Numeral 68.2 del artículo 68 del Decreto Supremo N.° 029-2021-PCM.
+[^88]: Artículo 85 del TUO del Código Tributario y artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
+[^89]: Numerales 25.1 y 25.2 del artículo 25 del RLIA.
+[^90]: Numeral 25.2 del artículo 25 del RLIA.
+[^91]: Artículo 23 de la Ley N.° 29733 y literal h) del artículo 7 del RLIA.
+[^92]: Numeral 25.3 del artículo 25 del RLIA.
+[^93]: Artículos 20 y 23 de la Ley N.° 29733.
+[^94]: Artículo 85 del TUO del Código Tributario y artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053.
+[^95]: Numeral 25.1 del artículo 25 del RLIA.
+[^96]: Texto Único Ordenado de la Ley N.° 27806, Ley de Transparencia y Acceso a la Información Pública, aprobado por Decreto Supremo N.° 021-2019-JUS.
+[^97]: Literal a) del numeral 10.2 del artículo 10 de la Directiva N.° 002-2026-PCM/SGTD.
+[^98]: Literal a) del artículo 7 del RLIA y compromiso 6 de la Política institucional de IA.
+[^99]: Literal b) del artículo 6 y numeral 30.2 del artículo 30 del RLIA.
+[^100]: Literal a) del artículo 303 de la Sección Segunda del ROF.
+[^101]: Artículo 123 y literal a) del artículo 124 de la Sección Segunda del ROF.
+[^102]: Artículo 302 y literal a) del artículo 303 de la Sección Segunda del ROF.
+[^103]: Literal b) del artículo 289 de la Sección Segunda del ROF.
+[^104]: Literal d) del artículo 289 de la Sección Segunda del ROF.
+[^105]: Literal c) del artículo 126 de la Sección Segunda del ROF.
+[^106]: Artículo 129 y literales b) y c) del artículo 130 de la Sección Segunda del ROF.
+[^107]: Literal a) del artículo 128 de la Sección Segunda del ROF.
+[^108]: Literal c) del artículo 289 de la Sección Segunda del ROF, y literal b) del numeral 8.6 y literal b) del numeral 8.15 del Manual de Políticas del SGSI (SGSI-MA-03).
+[^109]: Literal b) del artículo 313 y literal e) del artículo 315 de la Sección Segunda del ROF.
+[^110]: Control A.10.3 del Anexo A de la NTP-ISO/IEC 42001:2025, de uso obligatorio para el desarrollo de SBIA según el numeral 28.2 del artículo 28 del RLIA. Su guía de implementación (B.10.3) comprende a los proveedores de modelos y de otros componentes, además del sistema completo.
+[^111]: Numeral 1 del artículo 29 y artículo 32 del Reglamento de la Ley N.° 29733, aprobado por Decreto Supremo N.° 016-2024-JUS.
+[^112]: Para la información sujeta a reserva tributaria, la prohibición se sustenta en el artículo 85 del TUO del Código Tributario, que extiende la obligación de mantener la reserva a quienes accedan a esa información; para la información obtenida para la gestión del riesgo aduanero, en el artículo 163 de la Ley General de Aduanas, aprobada por Decreto Legislativo N.° 1053; y para los datos personales, en el artículo 30 de la Ley N.° 29733, que prohíbe a quien presta servicios de tratamiento por cuenta de terceros aplicarlos o usarlos con un fin distinto al que figura en el contrato o convenio.
+[^113]: Numeral 31.1 del artículo 31 del RLIA. Ese numeral, que forma parte de las obligaciones de las organizaciones del sector privado, obliga al desarrollador o implementador de un sistema de riesgo alto a mantener un registro actualizado sobre esas materias. Se toma como referencia del contenido de la documentación; la obligación del proveedor frente a la SUNAT deriva del contrato.
+[^114]: El numeral 25.1 del artículo 25 del RLIA reconoce el respeto del secreto industrial y comercial al regular la transparencia algorítmica hacia el usuario. Se toma como referencia.
+[^115]: Literal e) del artículo 126 de la Sección Segunda del ROF.
 [^116]: Literales a) y f) del artículo 42 de la Sección Primera del ROF, y literal c) del numeral 10.2 del artículo 10 de la Directiva N.° 002-2026-PCM/SGTD.
 [^117]: Numerales 28.1 y 28.2 del artículo 28 del RLIA.
 [^118]: Numeral 27.1 del artículo 27 del RLIA.
